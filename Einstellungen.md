@@ -52,3 +52,7 @@ _Beispiel: MSIE 6, Opera_
 Minimierung (<a href="http://en.wikipedia.org/wiki/Minification_(programming)">Minification</a>) der Browser-Ausgabe. Überflüssige Zeichen wie Umbrüche und HTML-Kommentare werden aus dem Quelltext entfernt. Geht die Darstellung der Blogseite stellenweise kaputt, (z.B. Adsense-Werbebanner sind verschwunden), gehört die Option entweder gänzlich deaktiviert oder nur auf HTML beschränkt.
 
 Integrierter Filter: _cachify_minify_ignore_tags_
+
+---
+
+Zurück zu: [[Wiki Home|Home]]
