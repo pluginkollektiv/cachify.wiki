@@ -1,0 +1,13 @@
+Dass die professionelle und passionierte (Weiter)Entwicklung eines Plugins mit (Zeit)Aufwand verbunden ist, versteht sich von selbst und dürfte jedem Nutzer klar sein.
+
+Lust die Weiterentwicklung von _Cachify_ voranzutreiben?
+
+* [PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=ZAQUT9RLPW8QN)
+* [Flattr](https://flattr.com/t/1733733)
+* [Amazon](https://www.amazon.de/registry/wishlist/2U5I7F9649LOJ)
+
+Danke!
+
+---
+
+Zurück zu: [[Wiki Home|Home]]
