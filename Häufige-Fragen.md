@@ -1,0 +1,13 @@
+Hat das obige Online-Handbuch nicht alle Fragen beantwortet? Vielleicht helfen nachfolgende Antworten auf die oft gestellten Fragen.
+
+### PHP Fatal error: Cannot use output buffering in output buffering display handlers in Unknown on line 0
+Nach der Inbetriebnahme des Caching-Plugins kann es zu abgebildeter Fehlermeldung kommen. Der Hinweis erscheint, weil keine Cache-Festplattendateien zur Ausgabe existieren. Das liegt vermutlich daran, dass _Cachify_ keine Files im Cache-Ordner ablegen konnte. Bitte Schreibrechte für den Cache-Ordner (zu finden im WordPress-Verzeichnis _wp-content_) prüfen und ggf. korrekt setzen.
+
+### Cachify HDD: Zeichenkodierung funktioniert nicht korrekt
+Durch die Umstellung auf _Cachify_ HDD wird kein PHP ausgeführt. Bei falsch konfigurierten Servern kann dadurch zur fehlerhaften Darstellung der Sonderzeichen auf Webseiten kommen. Der Fehler lässt sich durch eine Erweiterung der Systemdatei .htaccess beheben: _AddDefaultCharset UTF-8_
+
+### CDN-Unterstützung in Cachify?
+Aktuell verfügt das Caching-Plugin für WordPress über keine Anbindung an einen CDN-Anbieter. Zwar wird das Buzzword [CDN](http://de.wikipedia.org/wiki/Content_Delivery_Network) (Content Delivery Network) als Performance-Faktor angepriesen, für WordPress-Websites mit nationalem Publikum macht CDN wenig Sinn. Siehe den Beitrag „[Macht kein CDN](https://plus.google.com/114450218898660299759/posts/NgZn7yHsQo7)“.
+
+### PHP OPcache als Caching-Methode?
+Im Vergleich zu APC ([Alternative PHP Cache](http://de.wikipedia.org/wiki/Alternative_PHP_Cache)) ist [PHP OPcache](http://php.net/manual/de/book.opcache.php) nicht in der Lage, Inhalte mit benutzerdefinierten Schlüsseln (_Keys_) und Werten (_Values_) aufzunehmen. Aus diesem Grund kann _Cachify_ den _PHP OPcache_ als Caching-Methode nicht berücksichtigen.
