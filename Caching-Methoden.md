@@ -144,7 +144,7 @@ Erweiterung der _.htaccess_ (Apache) (https://gist.github.com/sergejmueller/2027
 _Hinweise zu .htaccess Anpassungen_
 
 * Innerhalb der _.htaccess_ besitzt die obige Erweiterung eine höhere Priorität und muss daher oberhalb der WordPress Rewrite-Regeln (markiert meist durch _# BEGIN WordPress … # END WordPress_) platziert werden.
-* Einige (wenige) Hoster (domainFACTORY und 1und1 gehören dazu) stellen die Apache-Variable _%{DOCUMENT_ROOT}_ nicht zur Verfügung. Das führt zu einem unvollständigen Datei-Pfad. In solchen Fällen bitte den Document-Pfad manuell (statt Variable) voranstellen, siehe Anleitung [DOCUMENT_ROOT in .htaccess durch Serverpfad ersetzen](http://cup.wpcoder.de/htaccess-document-root/).
+* Einige (wenige) Hoster (domainFACTORY und 1und1 gehören dazu) stellen die Apache-Variable _%{DOCUMENT_ROOT}_ nicht zur Verfügung. Das führt zu einem unvollständigen Datei-Pfad. In solchen Fällen bitte den Document-Pfad manuell (statt Variable) voranstellen, siehe Anleitung [DOCUMENT_ROOT in .htaccess durch Serverpfad ersetzen](http://domainhostinfo.de/so-funktioniert-cachify-auch-bei-domainfactory/).
 * Änderungen an der Datei _.htaccess_ können nicht vorgenommen werden, wenn PHP als _fcgi_ ausgeführt wird.
 * Kommt es teilweise zu fehlerhaften Weiterleitungen innerhalb des Blogs, so kann die [Abschaltung](https://gist.github.com/sergejmueller/5398965) des _Apache Content Cache_ Abhilfe schaffen.
 * Ist in WordPress das WPTouch-Plugin (oder ein anderes Mobile-Plugin) installiert, müssen RewriteRules erweitert werden, siehe [Gist](https://gist.github.com/sergejmueller/a15b7377fde8453893f3).
