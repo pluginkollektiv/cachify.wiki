@@ -109,34 +109,59 @@ Zusätzlich zu einer HTML-Variante der Webseiten fertigt _Cachify_ eine GZIP-kom
 
 Erweiterung der _.htaccess_ (Apache) (https://gist.github.com/sergejmueller/2027249#file-htaccess)
 ```
-# BEGINN CACHIFY
+# BEGIN CACHIFY
 <IfModule mod_rewrite.c>
-    # ENGINE ON
-    RewriteEngine On
+	# ENGINE ON
+	RewriteEngine On
  
-    # GZIP FILE
-    <IfModule mod_mime.c>
-        RewriteCond %{REQUEST_URI} /$
-        RewriteCond %{REQUEST_URI} !^/wp-admin/.*
-        RewriteCond %{REQUEST_METHOD} !=POST
-        RewriteCond %{QUERY_STRING} =""
-        RewriteCond %{HTTP_COOKIE} !(wp-postpass|wordpress_logged_in|comment_author)_
-        RewriteCond %{HTTP:Accept-Encoding} gzip
-        RewriteCond %{DOCUMENT_ROOT}/wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html.gz -f
-        RewriteRule ^(.*) /wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html.gz [L]
+	# GZIP FILE
+	<IfModule mod_mime.c>
+		# no SSL
+		RewriteCond %{HTTPS} off
+		RewriteCond %{REQUEST_URI} /$
+		RewriteCond %{REQUEST_URI} !^/wp-admin/.*
+		RewriteCond %{REQUEST_METHOD} !=POST
+		RewriteCond %{QUERY_STRING} =""
+		RewriteCond %{HTTP_COOKIE} !(wp-postpass|wordpress_logged_in|comment_author)_
+		RewriteCond %{HTTP:Accept-Encoding} gzip
+		RewriteCond %{DOCUMENT_ROOT}/wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html.gz -f
+		RewriteRule ^(.*) /wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html.gz [L]
  
-        AddType text/html .gz
-        AddEncoding gzip .gz
-    </IfModule>
+		# SSL enabled
+		RewriteCond %{HTTPS} on
+		RewriteCond %{REQUEST_URI} /$
+		RewriteCond %{REQUEST_URI} !^/wp-admin/.*
+		RewriteCond %{REQUEST_METHOD} !=POST
+		RewriteCond %{QUERY_STRING} =""
+		RewriteCond %{HTTP_COOKIE} !(wp-postpass|wordpress_logged_in|comment_author)_
+		RewriteCond %{HTTP:Accept-Encoding} gzip
+		RewriteCond %{DOCUMENT_ROOT}/wp-content/cache/cachify/https-%{HTTP_HOST}%{REQUEST_URI}index.html.gz -f
+		RewriteRule ^(.*) /wp-content/cache/cachify/https-%{HTTP_HOST}%{REQUEST_URI}index.html.gz [L]
  
-    # HTML FILE
-    RewriteCond %{REQUEST_URI} /$
-    RewriteCond %{REQUEST_URI} !^/wp-admin/.*
-    RewriteCond %{REQUEST_METHOD} !=POST
-    RewriteCond %{QUERY_STRING} =""
-    RewriteCond %{HTTP_COOKIE} !(wp-postpass|wordpress_logged_in|comment_author)_
-    RewriteCond %{DOCUMENT_ROOT}/wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html -f
-    RewriteRule ^(.*) /wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html [L]
+		AddType text/html .gz
+		AddEncoding gzip .gz
+	</IfModule>
+ 
+	# HTML FILE
+	# no SSL
+ 	RewriteCond %{HTTPS} off
+	RewriteCond %{REQUEST_URI} /$
+	RewriteCond %{REQUEST_URI} !^/wp-admin/.*
+	RewriteCond %{REQUEST_METHOD} !=POST
+	RewriteCond %{QUERY_STRING} =""
+	RewriteCond %{HTTP_COOKIE} !(wp-postpass|wordpress_logged_in|comment_author)_
+	RewriteCond %{DOCUMENT_ROOT}/wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html -f
+	RewriteRule ^(.*) /wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html [L]
+
+	# SSL enabled
+ 	RewriteCond %{HTTPS} on
+ 	RewriteCond %{REQUEST_URI} /$
+ 	RewriteCond %{REQUEST_URI} !^/wp-admin/.*
+ 	RewriteCond %{REQUEST_METHOD} !=POST
+ 	RewriteCond %{QUERY_STRING} =""
+ 	RewriteCond %{HTTP_COOKIE} !(wp-postpass|wordpress_logged_in|comment_author)_
+	RewriteCond %{DOCUMENT_ROOT}/wp-content/cache/cachify/https-%{HTTP_HOST}%{REQUEST_URI}index.html -f
+ 	RewriteRule ^(.*) /wp-content/cache/cachify/https-%{HTTP_HOST}%{REQUEST_URI}index.html [L]
 </IfModule>
 # END CACHIFY
 ```
