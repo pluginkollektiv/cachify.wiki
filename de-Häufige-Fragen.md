@@ -25,3 +25,13 @@ Im Vergleich zu APC ([Alternative PHP Cache](http://de.wikipedia.org/wiki/Altern
 * Nach WordPress-Aktualisierung
 * Beim Klick auf den Papierkorb-Button in der Adminleiste
 * Beim Speichern von _Cachify_&#8211; und <a href="https://plus.google.com/b/106964298865639944324/" target="_blank">wpSEO</a>-Optionen
+
+### Welche Bereiche der Website werden nicht standardmäßig gecached? ###
+* Passwort-geschützte Seiten
+* Feeds
+* Trackbacks
+* Robots
+* Vorschau
+* Mobile-Themes (WP-Touch, Carrington, Jetpack Mobile)
+* Suche
+* Fehlerseiten
