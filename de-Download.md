@@ -1,5 +1,5 @@
 ## Quelle
-WordPress Plugin-Repo: <a href="https://wordpress.org/plugins/cachify/">&rsaquo; Cachify &#8211; Caching für WordPress &darr;</a>
+WordPress Plugin-Repo: <a href="https://de.wordpress.org/plugins/cachify/">&rsaquo; Cachify &#8211; Caching für WordPress &darr;</a>
 
 ### Mindestanforderungen
 * WordPress 3.8
