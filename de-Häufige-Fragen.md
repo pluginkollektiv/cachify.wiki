@@ -35,3 +35,10 @@ Im Vergleich zu APC ([Alternative PHP Cache](http://de.wikipedia.org/wiki/Altern
 * Mobile-Themes (WP-Touch, Carrington, Jetpack Mobile)
 * Suche
 * Fehlerseiten
+
+### Der Cache-Ordner wird von Suchmaschinen indexiert! ###
+Um sicherzustellen, dass Google und andere Suchmaschinen den statischen Inhalt des Cache-Ordners nicht indexieren (sonst könnte es doppelte Inhalte geben), sollte die im Hauptverzeichnis einer WordPress-Installation befindliche Datei robots.txt erweitert werden, indem der Pfad zum Ordner mit Cache-Dateien gesperrt (disallow) wird. Dieses Problem sollte nur auftreten, wenn Sie eine *statische robots.txt* verwenden oder den *wp-content*-Pfad geändert haben. Und so könnte eine robots.txt aussehen:
+
+`User-agent: *
+Disallow: /wp-content/cache/cachify/
+Allow: /`
