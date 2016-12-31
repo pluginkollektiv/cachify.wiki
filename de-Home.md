@@ -6,7 +6,7 @@ Mit zunehmender Anzahl an dynamischen Widgets, Templates und Plugins neigt ein W
 * [Features](https://github.com/pluginkollektiv/cachify/wiki/Features)
 * [Funktionsweise](https://github.com/pluginkollektiv/cachify/wiki/Funktionsweise)
 * [Einstellungen](https://github.com/pluginkollektiv/cachify/wiki/Einstellungen)
-* [Caching-Methoden](https://github.com/pluginkollektiv/cachify/wiki/Caching-Methoden)
+* [Caching-Methoden](https://github.com/pluginkollektiv/cachify/wiki/de-Caching-Methoden)
 * [Unterstützung](https://github.com/pluginkollektiv/cachify/wiki/Unterst%C3%BCtzung)
 * [Download](https://github.com/pluginkollektiv/cachify/wiki/Download)
 * [Häufige Fragen](https://github.com/pluginkollektiv/cachify/wiki/H%C3%A4ufige-Fragen)
