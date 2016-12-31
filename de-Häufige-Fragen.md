@@ -16,3 +16,12 @@ Aktuell verfügt das Caching-Plugin für WordPress über keine Anbindung an eine
 
 ### PHP OPcache als Caching-Methode?
 Im Vergleich zu APC ([Alternative PHP Cache](http://de.wikipedia.org/wiki/Alternative_PHP_Cache)) ist [PHP OPcache](http://php.net/manual/de/book.opcache.php) nicht in der Lage, Inhalte mit benutzerdefinierten Schlüsseln (_Keys_) und Werten (_Values_) aufzunehmen. Aus diesem Grund kann _Cachify_ den _PHP OPcache_ als Caching-Methode nicht berücksichtigen.
+
+### Wann leert Cachify automatisch seinen Cache? ###
+* Nach Veröffentlichung neuer Beiträge
+* Nach Veröffentlichung neuer Seiten
+* Nach Veröffentlichung neuer Custom Post Types
+* Nach Veröffentlichung geplanter Beiträge (nur _Cachify_ DB)
+* Nach WordPress-Aktualisierung
+* Beim Klick auf den Papierkorb-Button in der Adminleiste
+* Beim Speichern von _Cachify_&#8211; und <a href="https://plus.google.com/b/106964298865639944324/" target="_blank">wpSEO</a>-Optionen
