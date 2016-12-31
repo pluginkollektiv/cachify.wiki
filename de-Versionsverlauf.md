@@ -1,6 +1,19 @@
+### Version 2.2.4 vom 15.08.2016
+* Cache für gemischte HTTPS und HTTP-Umgebungen behoben
+* Behebt ein Problem mit der Symboldarstellung in der Admin-Toolbar
+* Stellt die Kompatibilität mit der aktuellen WordPress-Version sicher
+
+### Version 2.2.3 vom 12.07.2016
+
+* Neu: Eine POT-Datei generiert
+* Neu: formale deutsche Übersetzung (Sie) hinzugefügt
+* README.md aktualisiert, übersetzt und formatiert
+* Verwaiste Link-Adressen in Plugin und Sprachdateien aktualisiert
+* Plugin Autor aktualisiert
+
 ### Version 2.2.2 vom 12.03.2015
 
-* Fix: Parameter-Rückgabe beim Filter _dashboard_glance_items_
+* Fehlerbehebung: Parameter-Rückgabe beim Filter _dashboard_glance_items_
 * Großzügige Anwendung des Filters _esc_html_
 
 ### Version 2.2.1 vom 13.12.2014
