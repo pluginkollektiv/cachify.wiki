@@ -1,0 +1,1 @@
+The full Changelog can be found [here](https://github.com/pluginkollektiv/cachify/blob/master/CHANGELOG.md).
