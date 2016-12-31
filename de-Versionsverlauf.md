@@ -1,3 +1,5 @@
+Language: [en](https://github.com/pluginkollektiv/cachify/wiki/en-Changelog), [de](https://github.com/pluginkollektiv/cachify/wiki/de-Versionsverlauf)
+
 ### Version 2.2.4 vom 15.08.2016
 * Cache für gemischte HTTPS und HTTP-Umgebungen behoben
 * Behebt ein Problem mit der Symboldarstellung in der Admin-Toolbar
