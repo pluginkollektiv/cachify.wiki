@@ -9,9 +9,9 @@ WordPress Plugin-Repo: <a href="https://wordpress.org/plugins/cachify/">&rsaquo;
 
 ### Hinweise
 
-* Je nach Caching-Methode ist es mit einem Zuwachs der Datenbank- bzw. Festplattengröße zu rechnen.
+* Je nach Caching-Methode ist mit einem Zuwachs der Datenbankgröße bzw. Festplattenbelegung zu rechnen.
 * Nach der Inbetriebnahme sind Blogseiten auf Fehlerfreiheit zu überprüfen.
 * Alle Aktionen an Kommentaren lösen einen Neuaufbau ausschließlich der betroffenen Artikelseite im Cache aus.
 
 ### Schon gewusst?
-_Cachify_ verfügt über eine eigene Produktseite: <a href="http://cachify.de/">Cachify.de</a></p>
+_Cachify_ verfügt über eine eigene Produktseite: <a href="http://cachify.de/">Cachify.de</a>
