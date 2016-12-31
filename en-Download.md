@@ -1,3 +1,5 @@
+Language: [en](https://github.com/pluginkollektiv/cachify/wiki/en-Download), [de](https://github.com/pluginkollektiv/cachify/wiki/de-Download)
+
 ## Source
 WordPress Plugin Repo: <a href="https://wordpress.org/plugins/cachify/">&rsaquo; Cachify - Caching for WordPress &darr;</a>
 
