@@ -1,3 +1,5 @@
+Language: [en](https://github.com/pluginkollektiv/cachify/wiki/en-Features), [de](https://github.com/pluginkollektiv/cachify/wiki/de-Funktionen)
+
 Why should i use especially Cachify? There are several reasons for this:
 
 * Free and ad-free
