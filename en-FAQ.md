@@ -1,3 +1,5 @@
+Language: [en](https://github.com/pluginkollektiv/cachify/wiki/en-FAQ), [de](https://github.com/pluginkollektiv/cachify/wiki/de-H%C3%A4ufige-Fragen)
+
 ## Frequently Asked Questions ##
 
 ### PHP Fatal error: Cannot use output buffering in output buffering display handlers in Unknown on line 0 ###
