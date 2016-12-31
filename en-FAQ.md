@@ -1,6 +1,6 @@
 Language: [en](https://github.com/pluginkollektiv/cachify/wiki/en-FAQ), [de](https://github.com/pluginkollektiv/cachify/wiki/de-H%C3%A4ufige-Fragen)
 
-## Frequently Asked Questions ##
+The online manual didn't answer all the questions? Perhaps the following answers to the frequently asked questions could help.
 
 ### PHP Fatal error: Cannot use output buffering in output buffering display handlers in Unknown on line 0 ###
 This error message may occur after commissioning the caching plug-in. The hint appears because there are no cache files on the HDD for output. This is probably due to the fact that Cachify could not store files in the cache folder. Please check the write-permissions for the cache folder (found in the WordPress directory *wp-content*) and set them if necessary.
