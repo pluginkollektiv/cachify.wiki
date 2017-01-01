@@ -20,6 +20,8 @@ Why should i use especially Cachify? There are several reasons for this:
 * Settings for Apache and Nginx servers.
 * Extendability via hooks/filters.
 
+***
+
 # Jumping marks
 * [Features](https://github.com/pluginkollektiv/cachify/wiki/en-Features)
 * [Functionality](https://github.com/pluginkollektiv/cachify/wiki/en-Functionality)
