@@ -11,7 +11,7 @@ Zusätzlich profitiert auch die Ladezeit der Blogseiten, weil Webseiten prompter
 ![Cachify-Ausgabe im Quelltext](https://github.com/pluginkollektiv/assets/blob/master/cachify/images/cachify-cache-vergleich.png)
 _Cachify im Einsatz: Plugin-Ausgabe im Quelltext_
 
-**Cache-Reset: Automatisch und manuell**
+**Cache reset: Automatic and manual**
 
 Nach neu angelegten oder modifizierten Beiträgen leert _Cachify_ den kompletten Cache, da nach der Veröffentlichung des Artikels zu viele Veränderungen bzw. Verschiebungen innerhalb der Archivseiten zu erwarten sind. Ein effizienteres Management würde die Komplexität der Cache-Lösung steigern. Ausnahme: Änderungen an Kommentaren bewirken einen Neuaufbau des Cache ausschließlich für die betroffene Blogseite.
 
@@ -22,28 +22,28 @@ Die Einblendung der Schaltfläche &#8220;Cache leeren&#8221; kann über den Plug
 ![Cachify Adminbar Icon](https://github.com/pluginkollektiv/assets/blob/master/cachify/images/cachify-toolbar-icon.png)
 _Cachify-Cache leeren bequem in der WordPress Adminbar_
 
-**Automatische Leerung des Cache-Vorrats**
+**Automatic clearing of the cache**
 
-* Nach Veröffentlichung neuer Beiträge
-* Nach Veröffentlichung neuer Seiten
-* Nach Veröffentlichung neuer Custom Post Types
-* Nach Veröffentlichung geplanter Beiträge (nur _Cachify_ DB)
-* Nach WordPress-Aktualisierung
-* Beim Klick auf den Papierkorb-Button in der Adminleiste
-* Beim Speichern von _Cachify_&#8211; und <a href="https://plus.google.com/b/106964298865639944324/" target="_blank">wpSEO</a>-Optionen
+* After publishing new posts
+* After publishing new pages
+* After publishing new custom post types
+* After publishing new sheduled posts (only Cachify DB)
+* After updating WordPress
+* If you confirm the trash button on the adminbar
+* After saving Cachify and wpSEO settings
 
-**&#8211; Interne Ausnahmeliste** (Bereiche, die vom Cache ausgenommen sind)
+**&#8211; Internal Exception List** (Areas that are excluded from the cache)
 
-* Passwort-geschützte Seiten
+* Password protected pages
 * Feeds
 * Trackbacks
 * Robots
-* Vorschau
-* Mobile-Themes (WP-Touch, Carrington, Jetpack Mobile)
-* Suche
-* Fehlerseiten
+* Previews
+* Mobile-themes (WP-Touch, Carrington, Jetpack Mobile)
+* Search
+* Error pages
 
-**Schlusswort**
+**Conclusion**
 
 Die Dimension der Blogs mit eingesetztem Caching-Plugin ist sekundär: Das Ziel ist immer, die Datenbankanfragen und PHP-Ausführungen zu reduzieren, um den Server zu entlasten und die Anzeige-Geschwindigkeit zu beflügeln. Als Faustregel gilt: Je weniger Dynamik und Flexibilität, desto kluger der Cache, desto geschwinder die Webseiten.
 
