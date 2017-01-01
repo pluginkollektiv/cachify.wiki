@@ -9,6 +9,8 @@ Vier verfügbare Methode für die Zwischenspeicherung der Inhalte. Zu beachten i
 * _Memcached_ bei aktivem <a href="http://php.net/manual/en/book.memcached.php" target="_blank">Memcached</a> aufgesetzt auf Nginx.
 * _Festplatte_ als Caching-Art kann ausschließlich bei aktivierten WordPress-Permalinks genutzt werden.
 
+***
+
 ### Cache-Gültigkeit
 
 Aufbewahrungsdauer der Inhalte im Cache in Stunden. Funktionsweise: Erreicht die Lebensdauer einer Webseite im Cache den festgelegten Zeitraum, wird dieser Eintrag aus dem Cache entfernt und durch aktuelleren Inhalt ersetzt. Bei CMS-Seiten lohnt sich eine Zahl im Monatsbereich. Eine _0_ (Null) bedeutet einen unbefristet gültigen Cache. Bei _Festplatte_ als Caching-Art kann diese Option aus technischen Gründen nicht berücksichtigt werden.
@@ -22,6 +24,8 @@ In aktivierter Form sorgt die Checkbox dafür, dass alle Blogleser _ausgenommen 
 Nicht aktivierte Option bedeutet, angemeldete und kommentierende Nutzer sehen identische Ausgabe der Webseiten wie gewöhnliche Besucher (es wird also nicht unterscheiden und alle sehen alles gleich). Andernfalls dürfen angemeldete und kommentierende Nutzer keine Cache-Variante der Seite erzeugen bzw. ausgeliefert bekommen.
 
 Bei _APC_, _Memcached_ und _Festplatte_ als Caching-Methode muss zusätzlich zur Option eine Anpassung der Server-Systemdatei (_.htaccess_ etc.) vorgenommen werden, siehe dazu Informationen unten.
+
+***
 
 ### Cache-Generierung: Neue Kommentare leeren den Cache
 
@@ -55,4 +59,12 @@ Integrierter Filter: _cachify_minify_ignore_tags_
 
 ---
 
-Zurück zu: [[Wiki Home|Home]]
+# Sprungmarken
+* [Funktionen](https://github.com/pluginkollektiv/cachify/wiki/de-Funktionen)
+* [Funktionsweise](https://github.com/pluginkollektiv/cachify/wiki/de-Funktionsweise)
+* [Einstellungen](https://github.com/pluginkollektiv/cachify/wiki/de-Einstellungen)
+* [Caching-Methoden](https://github.com/pluginkollektiv/cachify/wiki/de-Caching-Methoden)
+* [Unterstützung](https://github.com/pluginkollektiv/cachify/wiki/de-Unterst%C3%BCtzung)
+* [Download](https://github.com/pluginkollektiv/cachify/wiki/de-Download)
+* [Häufige Fragen](https://github.com/pluginkollektiv/cachify/wiki/de-H%C3%A4ufige-Fragen)
+* [Versionsverlauf](https://github.com/pluginkollektiv/cachify/wiki/de-Versionsverlauf)
