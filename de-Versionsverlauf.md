@@ -215,3 +215,15 @@ Language: [en](https://github.com/pluginkollektiv/cachify/wiki/en-Changelog), [d
 ### Version 0.6 vom 09.01.2011
 
 * Live auf wordpress.org
+
+***
+
+# Sprungmarken
+* [Funktionen](https://github.com/pluginkollektiv/cachify/wiki/de-Funktionen)
+* [Funktionsweise](https://github.com/pluginkollektiv/cachify/wiki/de-Funktionsweise)
+* [Einstellungen](https://github.com/pluginkollektiv/cachify/wiki/de-Einstellungen)
+* [Caching-Methoden](https://github.com/pluginkollektiv/cachify/wiki/de-Caching-Methoden)
+* [Unterstützung](https://github.com/pluginkollektiv/cachify/wiki/de-Unterst%C3%BCtzung)
+* [Download](https://github.com/pluginkollektiv/cachify/wiki/de-Download)
+* [Häufige Fragen](https://github.com/pluginkollektiv/cachify/wiki/de-H%C3%A4ufige-Fragen)
+* [Versionsverlauf](https://github.com/pluginkollektiv/cachify/wiki/de-Versionsverlauf)
