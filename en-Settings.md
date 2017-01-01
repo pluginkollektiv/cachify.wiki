@@ -25,9 +25,9 @@ The duration of the content in the cache in hours. How it works: If the lifetime
 
 In aktivierter Form sorgt die Checkbox dafür, dass alle Blogleser _ausgenommen eingeloggte und bereits kommentierende Nutzer_ den Cache initialisieren dürfen und die zwischengespeicherte Version einer Blogseite angezeigt bekommen. Praktisch, wenn angemeldete Blog-Autoren und Administratoren beispielsweise die integrierte Admin-Bar oder Editieren-Links im Theme eingeblendet bekommen, die gewiss nicht zum Bestandteil der zwischengespeicherten Cache-Seite werden sollen.
 
-Nicht aktivierte Option bedeutet, angemeldete und kommentierende Nutzer sehen identische Ausgabe der Webseiten wie gewöhnliche Besucher (es wird also nicht unterscheiden und alle sehen alles gleich). Andernfalls dürfen angemeldete und kommentierende Nutzer keine Cache-Variante der Seite erzeugen bzw. ausgeliefert bekommen.
+Unchecked option means that logged in and commenting users will see identical output of the websites as ordinary visitors (so it will not differ and all look the same). Otherwise, registered and commenting users are not allowed to create or get delivered a cached variant of the page.
 
-Bei _APC_, _Memcached_ und _Festplatte_ als Caching-Methode muss zusätzlich zur Option eine Anpassung der Server-Systemdatei (_.htaccess_ etc.) vorgenommen werden, siehe [here](https://github.com/pluginkollektiv/cachify/wiki/en-Cache-Method).
+If you use _APC_, _Memcached_ or _Hard disk_ as a caching method, the server system file (_.htaccess_ etc.) must be additionally adapted to this option, see [here](https://github.com/pluginkollektiv/cachify/wiki/en-Cache-Method)
 
 ***
 
