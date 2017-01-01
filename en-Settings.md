@@ -6,7 +6,7 @@ Settings are adjustable on the plugin option page according to your wishes and c
 
 ### Cache method
 
-There are 4 methods for caching the content available. It should be noted that in the case of _APC_, _Memcached_ and _Hard disk_, various adaptations to server configuration files are necessary (see below).
+There are 4 methods for caching the content available. It should be noted that in the case of _APC_, _Memcached_ and _Hard disk_, various adaptations to server configuration files are necessary (see [here](https://github.com/pluginkollektiv/cachify/wiki/en-Cache-Method)).
 
 * _Database_ is always available.
 * _APC_ only with installed <a href="https://en.wikipedia.org/wiki/List_of_PHP_accelerators#Alternative_PHP_Cache_.28APC.29" target="_blank">Alternative PHP Cache</a> from version 3.1.4.
@@ -27,7 +27,7 @@ In aktivierter Form sorgt die Checkbox dafür, dass alle Blogleser _ausgenommen 
 
 Nicht aktivierte Option bedeutet, angemeldete und kommentierende Nutzer sehen identische Ausgabe der Webseiten wie gewöhnliche Besucher (es wird also nicht unterscheiden und alle sehen alles gleich). Andernfalls dürfen angemeldete und kommentierende Nutzer keine Cache-Variante der Seite erzeugen bzw. ausgeliefert bekommen.
 
-Bei _APC_, _Memcached_ und _Festplatte_ als Caching-Methode muss zusätzlich zur Option eine Anpassung der Server-Systemdatei (_.htaccess_ etc.) vorgenommen werden, siehe dazu Informationen unten.
+Bei _APC_, _Memcached_ und _Festplatte_ als Caching-Methode muss zusätzlich zur Option eine Anpassung der Server-Systemdatei (_.htaccess_ etc.) vorgenommen werden, siehe [here](https://github.com/pluginkollektiv/cachify/wiki/en-Cache-Method).
 
 ***
 
