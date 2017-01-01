@@ -6,7 +6,7 @@ Einstellungsmöglichkeiten sind auf der Plugin-Optionsseite nach Wünschen und G
 
 ### Cache-Aufbewahrungsort
 
-Es sind 4 Methoden für die Zwischenspeicherung der Inhalte verfügbar. Zu beachten ist, dass bei _APC_, _Memcached_ und _Festplatte_ diverse Anpassungen an Server-Konfigurationsdateien notwendig sind (siehe weiter unten).
+Es sind 4 Methoden für die Zwischenspeicherung der Inhalte verfügbar. Zu beachten ist, dass bei _APC_, _Memcached_ und _Festplatte_ diverse Anpassungen an Server-Konfigurationsdateien notwendig sind (siehe [hier](https://github.com/pluginkollektiv/cachify/wiki/de-Caching-Methoden)).
 
 * _Datenbank_ steht immer zur Verfügung.
 * _APC_ nur bei installiertem <a href="http://de.wikipedia.org/wiki/Alternative_PHP_Cache" target="_blank">Alternative PHP Cache</a> ab Version 3.1.4.
@@ -27,7 +27,7 @@ In aktivierter Form sorgt die Checkbox dafür, dass alle Blogleser _ausgenommen 
 
 Nicht aktivierte Option bedeutet, angemeldete und kommentierende Nutzer sehen identische Ausgabe der Webseiten wie gewöhnliche Besucher (es wird also nicht unterscheiden und alle sehen alles gleich). Andernfalls dürfen angemeldete und kommentierende Nutzer keine Cache-Variante der Seite erzeugen bzw. ausgeliefert bekommen.
 
-Bei _APC_, _Memcached_ und _Festplatte_ als Caching-Methode muss zusätzlich zur Option eine Anpassung der Server-Systemdatei (_.htaccess_ etc.) vorgenommen werden, siehe dazu Informationen unten.
+Bei _APC_, _Memcached_ und _Festplatte_ als Caching-Methode muss zusätzlich zur Option eine Anpassung der Server-Systemdatei (_.htaccess_ etc.) vorgenommen werden, siehe dazu [hier](https://github.com/pluginkollektiv/cachify/wiki/de-Caching-Methoden).
 
 ***
 
