@@ -11,7 +11,7 @@ There are 4 methods for caching the content available. It should be noted that i
 * _Database_ is always available.
 * _APC_ only with installed <a href="https://en.wikipedia.org/wiki/List_of_PHP_accelerators#Alternative_PHP_Cache_.28APC.29" target="_blank">Alternative PHP Cache</a> from version 3.1.4.
 * _Memcached_ when <a href="http://php.net/manual/en/book.memcached.php" target="_blank">Memcached</a> is active on Nginx.
-* _Hard disk_ as a caching type can only be used with activated WordPress permalinks.
+* _Hard disk_ as a caching type can only be used with activated [WordPress permalinks](https://codex.wordpress.org/Using_Permalinks).
 
 ***
 
