@@ -19,7 +19,7 @@ Aufbewahrungsdauer der Inhalte im Cache in Stunden. Funktionsweise: Erreicht die
 
 ***
 
-### Cache-Generierung: Kein Cache-Aufbau durch eingeloggte Nutzer
+### Cache-Generierung: Kein Cache-Aufbau durch angemeldete Benutzer
 
 In aktivierter Form sorgt die Checkbox dafür, dass alle Blogleser _ausgenommen eingeloggte und bereits kommentierende Nutzer_ den Cache initialisieren dürfen und die zwischengespeicherte Version einer Blogseite angezeigt bekommen. Praktisch, wenn angemeldete Blog-Autoren und Administratoren beispielsweise die integrierte Admin-Bar oder Editieren-Links im Theme eingeblendet bekommen, die gewiss nicht zum Bestandteil der zwischengespeicherten Cache-Seite werden sollen.
 
@@ -29,7 +29,7 @@ Bei _APC_, _Memcached_ und _Festplatte_ als Caching-Methode muss zusätzlich zur
 
 ***
 
-### Cache-Generierung: Neue Kommentare leeren den Cache
+### Cache-Generierung: Cache bei neuen Kommentaren leeren
 
 Die aktivierte Option setzt den kompletten Cache-Bestand bei neuen Kommentaren zurück. Kann nützlich sein, um die dynamische Ausgabe der Kommentaranzahl pro Beitrag auf Blogseiten wie die Startseite, Archivseiten, etc. aktuell zu halten.
 
@@ -55,7 +55,7 @@ _Beispiel: MSIE 6, Opera_
 
 ***
 
-### Quelltext-Minimierung
+### Cache-Minimierung
 
 Minimierung (<a href="http://en.wikipedia.org/wiki/Minification_(programming)">Minification</a>) der Browser-Ausgabe. Überflüssige Zeichen wie Umbrüche und HTML-Kommentare werden aus dem Quelltext entfernt. Geht die Darstellung der Blogseite stellenweise kaputt, (z.B. Adsense-Werbebanner sind verschwunden), gehört die Option entweder gänzlich deaktiviert oder nur auf HTML beschränkt.
 
