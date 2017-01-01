@@ -1,3 +1,5 @@
+Language: [en](https://github.com/pluginkollektiv/cachify/wiki/en-Donate), [de](https://github.com/pluginkollektiv/cachify/wiki/de-Unterst%C3%BCtzung)
+
 The fact that professional and passionate (further) development of a plugin is associated with (time) effort is needless to say and should be clear to every user.
 
 Would you like to promote the development of _Cachify_?
