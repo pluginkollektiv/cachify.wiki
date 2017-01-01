@@ -17,3 +17,13 @@ WordPress Plugin-Repo: <a href="https://de.wordpress.org/plugins/cachify/">&rsaq
 
 ### Schon gewusst?
 _Cachify_ verfügt über eine eigene Produktseite: <a href="http://cachify.de/">Cachify.de</a>
+
+# Sprungmarken
+* [Funktionen](https://github.com/pluginkollektiv/cachify/wiki/de-Funktionen)
+* [Funktionsweise](https://github.com/pluginkollektiv/cachify/wiki/de-Funktionsweise)
+* [Einstellungen](https://github.com/pluginkollektiv/cachify/wiki/de-Einstellungen)
+* [Caching-Methoden](https://github.com/pluginkollektiv/cachify/wiki/de-Caching-Methoden)
+* [Unterstützung](https://github.com/pluginkollektiv/cachify/wiki/de-Unterst%C3%BCtzung)
+* [Download](https://github.com/pluginkollektiv/cachify/wiki/de-Download)
+* [Häufige Fragen](https://github.com/pluginkollektiv/cachify/wiki/de-H%C3%A4ufige-Fragen)
+* [Versionsverlauf](https://github.com/pluginkollektiv/cachify/wiki/de-Versionsverlauf)
