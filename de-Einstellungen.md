@@ -11,7 +11,7 @@ Es sind 4 Methoden für die Zwischenspeicherung der Inhalte verfügbar. Zu beach
 * _Datenbank_ steht immer zur Verfügung.
 * _APC_ nur bei installiertem <a href="http://de.wikipedia.org/wiki/Alternative_PHP_Cache" target="_blank">Alternative PHP Cache</a> ab Version 3.1.4.
 * _Memcached_ bei aktivem <a href="http://php.net/manual/en/book.memcached.php" target="_blank">Memcached</a> aufgesetzt auf Nginx.
-* _Festplatte_ als Caching-Art kann ausschließlich bei aktivierten WordPress-Permalinks genutzt werden.
+* _Festplatte_ als Caching-Art kann ausschließlich bei aktivierten [WordPress-Permalinks](https://codex.wordpress.org/Using_Permalinks) genutzt werden.
 
 ***
 
