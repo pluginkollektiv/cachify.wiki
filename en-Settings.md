@@ -1,3 +1,5 @@
+Language: [en](https://github.com/pluginkollektiv/cachify/wiki/en-Settings), [de](https://github.com/pluginkollektiv/cachify/wiki/de-Einstellungen)
+
 Settings are adjustable on the plugin option page according to your wishes and circumstances. After saving the options, the site cache clears and the settings will take effect. Individual plugin options are explained below.
 
 ***
