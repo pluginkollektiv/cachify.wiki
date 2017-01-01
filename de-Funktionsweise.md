@@ -15,7 +15,7 @@ _Cachify im Einsatz: Plugin-Ausgabe im Quelltext_
 
 Nach neu angelegten oder modifizierten Beiträgen leert _Cachify_ den kompletten Cache, da nach der Veröffentlichung des Artikels zu viele Veränderungen bzw. Verschiebungen innerhalb der Archivseiten zu erwarten sind. Ein effizienteres Management würde die Komplexität der Cache-Lösung steigern. Ausnahme: Änderungen an Kommentaren bewirken einen Neuaufbau des Cache ausschließlich für die betroffene Blogseite.
 
-Ebenfalls zugunsten der Übersichtlichkeit und der Einfachheit des Codes stossen selten ausgeführte Element-Aktionen wie beispielsweise neu angelegte Kategorien und Tags keinen Cache-Refresh an. Bei Bedarf die _Cachify_-Schaltfläche _Cache leeren_ (Papierkorb-Icon) in der Admin Bar betätigen &#8211; daraufhin wird der aufbewahrte Zwischenspeicher eliminiert, mit der Neuindexierung der Daten wird begonnen. Netzwerkweit aktiviertes Plugin leert in diesem Fall den Cache aller Multisite-Blogs.
+Ebenfalls zugunsten der Übersichtlichkeit und der Einfachheit des Codes stoßen selten ausgeführte Element-Aktionen wie beispielsweise neu angelegte Kategorien und Tags keinen Cache-Refresh an. Bei Bedarf die _Cachify_-Schaltfläche _Cache leeren_ (Papierkorb-Icon) in der Admin Bar betätigen &#8211; daraufhin wird der aufbewahrte Zwischenspeicher eliminiert, mit der Neuindexierung der Daten wird begonnen. Netzwerkweit aktiviertes Plugin leert in diesem Fall den Cache aller Multisite-Blogs.
 
 Die Einblendung der Schaltfläche &#8220;Cache leeren&#8221; kann über den Plugin-eigenen Filter _cachify_user_can_flush_cache_ gesteuert werden. Im Lieferzustand bekommen alle WordPress-Nutzer mit der Rolle _Administrator_ den Button angezeigt und können diesen für die Leerung des Cache-Bestandes nutzen.
 
