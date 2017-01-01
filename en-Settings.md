@@ -23,7 +23,7 @@ The duration of the content in the cache in hours. How it works: If the lifetime
 
 ### Cache generation: No cache generation by logged in users
 
-In aktivierter Form sorgt die Checkbox dafür, dass alle Blogleser _ausgenommen eingeloggte und bereits kommentierende Nutzer_ den Cache initialisieren dürfen und die zwischengespeicherte Version einer Blogseite angezeigt bekommen. Praktisch, wenn angemeldete Blog-Autoren und Administratoren beispielsweise die integrierte Admin-Bar oder Editieren-Links im Theme eingeblendet bekommen, die gewiss nicht zum Bestandteil der zwischengespeicherten Cache-Seite werden sollen.
+When activated, the checkbox ensures that all blog readers _except logged in and already commented users_ are allowed to initialize the cache and get displayed the cached version of a blog page. Practically, for example if registered blog authors and administrators get displayed the integrated admin bar or edit links in the theme, which should certainly not be part of the cached cache page.
 
 Unchecked option means that logged in and commenting users will see identical output of the websites as ordinary visitors (so it will not differ and all look the same). Otherwise, registered and commenting users are not allowed to create or get delivered a cached variant of the page.
 
