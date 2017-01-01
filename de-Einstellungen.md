@@ -43,6 +43,8 @@ _Beispiel: 1, 2, 3_
 
 Integrierter Filter: <a href="https://gist.github.com/sergejmueller/6990637" target="_blank">cachify_skip_cache</a>
 
+***
+
 ### Cache-Ausnahmen: Browser User-Agents
 
 Erweiterung der Ausnahmeliste für einzelne Browser. Komma-separierte Liste der <a href="http://de.wikipedia.org/wiki/User_Agent">User Agents</a> (gerne nur der wesentliche Teil des Strings), die vom Cache ausgeschlossen werden sollen.
