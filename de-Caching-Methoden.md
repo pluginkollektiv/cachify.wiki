@@ -282,3 +282,13 @@ if ( has_action('cachify_remove_post_cache') ) {
 <li><a target="_blank" href="https://drive.google.com/file/d/0B2Z45oXDddyKTEt0ZlJiaE9rcDQ/edit?usp=sharing">WordPress-Belastung mit und ohne Cachify</a></li>
 <li><a target="_blank" href="https://plus.google.com/+SergejMüller/posts/JBYm89Meh61">Cachify Memcached vs. Cachify Festplatte</a></li>
 </ul>
+
+# Sprungmarken
+* [Funktionen](https://github.com/pluginkollektiv/cachify/wiki/de-Funktionen)
+* [Funktionsweise](https://github.com/pluginkollektiv/cachify/wiki/de-Funktionsweise)
+* [Einstellungen](https://github.com/pluginkollektiv/cachify/wiki/de-Einstellungen)
+* [Caching-Methoden](https://github.com/pluginkollektiv/cachify/wiki/de-Caching-Methoden)
+* [Unterstützung](https://github.com/pluginkollektiv/cachify/wiki/de-Unterst%C3%BCtzung)
+* [Download](https://github.com/pluginkollektiv/cachify/wiki/de-Download)
+* [Häufige Fragen](https://github.com/pluginkollektiv/cachify/wiki/de-H%C3%A4ufige-Fragen)
+* [Versionsverlauf](https://github.com/pluginkollektiv/cachify/wiki/de-Versionsverlauf)
