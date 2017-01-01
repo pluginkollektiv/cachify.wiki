@@ -33,7 +33,7 @@ Bei _APC_, _Memcached_ und _Festplatte_ als Caching-Methode muss zusätzlich zur
 
 ### Cache-Generierung: Cache bei neuen Kommentaren leeren
 
-Die aktivierte Option setzt den kompletten Cache-Bestand bei neuen Kommentaren zurück. Kann nützlich sein, um die dynamische Ausgabe der Kommentaranzahl pro Beitrag auf Blogseiten wie die Startseite, Archivseiten, etc. aktuell zu halten.
+Die aktivierte Option setzt den kompletten Cache-Bestand bei neuen Kommentaren zurück. Kann nützlich sein, um die dynamische Ausgabe der Kommentaranzahl pro Beitrag auf Blogseiten wie der Startseite, Archivseiten, etc. aktuell zu halten.
 
 Diese Funktion wird ausschließlich auf kleineren Projekten empfohlen, wo selten kommentiert wird, da der Cachify-Cache andernfalls zu oft neu aufgebaut werden müsste.
 
