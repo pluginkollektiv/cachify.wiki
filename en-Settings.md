@@ -6,12 +6,12 @@ Settings are adjustable on the plugin option page according to your wishes and c
 
 ### Cache method
 
-Es sind 4 Methoden für die Zwischenspeicherung der Inhalte verfügbar. Zu beachten ist, dass bei _APC_, _Memcached_ und _Festplatte_ diverse Anpassungen an Server-Konfigurationsdateien notwendig sind (siehe weiter unten).
+There are 4 methods for caching the content available. It should be noted that in the case of _APC_, _Memcached_ and _Hard disk_, various adaptations to server configuration files are necessary (see below).
 
-* _Datenbank_ steht immer zur Verfügung.
-* _APC_ nur bei installiertem <a href="http://de.wikipedia.org/wiki/Alternative_PHP_Cache" target="_blank">Alternative PHP Cache</a> ab Version 3.1.4.
-* _Memcached_ bei aktivem <a href="http://php.net/manual/en/book.memcached.php" target="_blank">Memcached</a> aufgesetzt auf Nginx.
-* _Festplatte_ als Caching-Art kann ausschließlich bei aktivierten WordPress-Permalinks genutzt werden.
+* _Database_ is always available.
+* _APC_ only with installed <a href="http://de.wikipedia.org/wiki/Alternative_PHP_Cache" target="_blank">Alternative PHP Cache</a> from version 3.1.4.
+* _Memcached_ when <a href="http://php.net/manual/en/book.memcached.php" target="_blank">Memcached</a> is active on Nginx.
+* _Hard disk_ as a caching type can only be used with activated WordPress permalinks.
 
 ***
 
