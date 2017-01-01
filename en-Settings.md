@@ -39,7 +39,7 @@ Die Funktion wird ausschließlich auf kleineren Projekten empfohlen, wo selten k
 
 ### Cache exceptions: Post/Page-IDs
 
-Erweiterung der Ausnahmeliste für einzelne Blogseiten. Eine Komma-separierte Liste an Post- und/oder Page-IDs, die vom Cache ausgeschlossen werden sollen.
+Extension of the exception list for individual blog pages. A comma separated list of post and/pr page IDs that should be excluded from the cache.
 
 _Example: 1, 2, 3_
 
@@ -49,7 +49,7 @@ Integrated filter: <a href="https://gist.github.com/sergejmueller/6990637" targe
 
 ### Cache exceptions: Browser User-Agents
 
-Erweiterung der Ausnahmeliste für einzelne Browser. Komma-separierte Liste der <a href="http://de.wikipedia.org/wiki/User_Agent">User Agents</a> (gerne nur der wesentliche Teil des Strings), die vom Cache ausgeschlossen werden sollen.
+Extension of the exception list for individual browsers. Comma-separated list of the <a href="http://de.wikipedia.org/wiki/User_Agent">User Agents</a> (if you want you can only specify the main part of the string) that should be excluded from the cache.
 
 _Example: MSIE 6, Opera_
 
@@ -57,7 +57,7 @@ _Example: MSIE 6, Opera_
 
 ### Cache minify
 
-Minimierung (<a href="http://en.wikipedia.org/wiki/Minification_(programming)">Minification</a>) der Browser-Ausgabe. Überflüssige Zeichen wie Umbrüche und HTML-Kommentare werden aus dem Quelltext entfernt. Geht die Darstellung der Blogseite stellenweise kaputt, (z.B. Adsense-Werbebanner sind verschwunden), gehört die Option entweder gänzlich deaktiviert oder nur auf HTML beschränkt.
+<a href="http://en.wikipedia.org/wiki/Minification_(programming)">Minification</a> of the browser output. Any unnecessary characters such as breaks and HTML comments are removed from the source code. If the display of the blog page is broken in some parts (eg Adsense advertising banners have disappeared), the option should be completely deactivated or only restricted to HTML.
 
 Integrated filter: _cachify_minify_ignore_tags_
 
