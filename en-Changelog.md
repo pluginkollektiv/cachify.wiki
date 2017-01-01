@@ -2,6 +2,8 @@ Language: [en](https://github.com/pluginkollektiv/cachify/wiki/en-Changelog), [d
 
 The full english Changelog can be found [here](https://github.com/pluginkollektiv/cachify/blob/master/CHANGELOG.md).
 
+***
+
 # Jumping marks
 * [Features](https://github.com/pluginkollektiv/cachify/wiki/en-Features)
 * [Functionality](https://github.com/pluginkollektiv/cachify/wiki/en-Functionality)
