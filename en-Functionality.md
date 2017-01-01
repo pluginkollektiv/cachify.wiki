@@ -20,7 +20,7 @@ Ebenfalls zugunsten der Übersichtlichkeit und der Einfachheit des Codes stossen
 Die Einblendung der Schaltfläche &#8220;Cache leeren&#8221; kann über den Plugin-eigenen Filter _cachify_user_can_flush_cache_ gesteuert werden. Im Lieferzustand bekommen alle WordPress-Nutzer mit der Rolle _Administrator_ den Button angezeigt und können diesen für die Leerung des Cache-Bestandes nutzen.
 
 ![Cachify Adminbar Icon](https://github.com/pluginkollektiv/assets/blob/master/cachify/images/cachify-toolbar-icon.png)
-_Cachify-Cache leeren bequem in der WordPress Adminbar_
+_Flush the cachify cache comfortably in the WordPress Admin Bar_
 
 **Automatic clearing of the cache**
 
@@ -45,7 +45,7 @@ _Cachify-Cache leeren bequem in der WordPress Adminbar_
 
 **Conclusion**
 
-Die Dimension der Blogs mit eingesetztem Caching-Plugin ist sekundär: Das Ziel ist immer, die Datenbankanfragen und PHP-Ausführungen zu reduzieren, um den Server zu entlasten und die Anzeige-Geschwindigkeit zu beflügeln. Als Faustregel gilt: Je weniger Dynamik und Flexibilität, desto kluger der Cache, desto geschwinder die Webseiten.
+The dimension of the blogs that use this caching plugin is secondary: the goal is always to reduce the database queries and PHP executions to relieve the server and to boost speed until the page is displayed. As a rule of thumb, the less dynamism and flexibility, the more clever the cache, the faster the web pages.
 
 ***
 
