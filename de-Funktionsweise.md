@@ -44,3 +44,15 @@ _Cachify-Cache leeren bequem in der WordPress Adminbar_
 **Schlusswort**
 
 Die Dimension der Blogs mit eingesetztem Caching-Plugin ist sekundär: Das Ziel ist immer, die Datenbankanfragen und PHP-Ausführungen zu reduzieren, um den Server zu entlasten und die Anzeige-Geschwindigkeit zu beflügeln. Als Faustregel gilt: Je weniger Dynamik und Flexibilität, desto kluger der Cache, desto geschwinder die Webseiten.
+
+***
+
+# Sprungmarken
+* [Funktionen](https://github.com/pluginkollektiv/cachify/wiki/de-Funktionen)
+* [Funktionsweise](https://github.com/pluginkollektiv/cachify/wiki/de-Funktionsweise)
+* [Einstellungen](https://github.com/pluginkollektiv/cachify/wiki/de-Einstellungen)
+* [Caching-Methoden](https://github.com/pluginkollektiv/cachify/wiki/de-Caching-Methoden)
+* [Unterstützung](https://github.com/pluginkollektiv/cachify/wiki/de-Unterst%C3%BCtzung)
+* [Download](https://github.com/pluginkollektiv/cachify/wiki/de-Download)
+* [Häufige Fragen](https://github.com/pluginkollektiv/cachify/wiki/de-H%C3%A4ufige-Fragen)
+* [Versionsverlauf](https://github.com/pluginkollektiv/cachify/wiki/de-Versionsverlauf)
