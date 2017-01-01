@@ -1,6 +1,6 @@
-Einstellungsmöglichkeiten sind auf der Plugin-Optionsseite nach Wünschen und Gegebenheiten frei veränderbar. Nach dem Speichern der Optionen leert sich der Website-Cache und vorgenommene Einstellungen beginnen mit ihrer Wirkung. Nachfolgend werden einzelne Plugin-Optionen erklärt.
+Settings are adjustable on the plugin option page according to your wishes and circumstances. After saving the options, the site cache clears and the settings will take effect. Individual plugin options are explained below.
 
-### Cache-Aufbewahrungsort
+### Cache method
 
 Es sind 4 Methoden für die Zwischenspeicherung der Inhalte verfügbar. Zu beachten ist, dass bei _APC_, _Memcached_ und _Festplatte_ diverse Anpassungen an Server-Konfigurationsdateien notwendig sind (siehe weiter unten).
 
@@ -11,13 +11,13 @@ Es sind 4 Methoden für die Zwischenspeicherung der Inhalte verfügbar. Zu beach
 
 ***
 
-### Cache-Gültigkeit
+### Cache expiration
 
 Aufbewahrungsdauer der Inhalte im Cache in Stunden. Funktionsweise: Erreicht die Lebensdauer einer Webseite im Cache den festgelegten Zeitraum, wird dieser Eintrag aus dem Cache entfernt und durch aktuelleren Inhalt ersetzt. Bei CMS-Seiten lohnt sich eine Zahl im Monatsbereich. Eine _0_ (Null) bedeutet einen unbefristet gültigen Cache. Bei _Festplatte_ als Caching-Art kann diese Option aus technischen Gründen nicht berücksichtigt werden.
 
 ***
 
-### Cache-Generierung: Kein Cache-Aufbau durch eingeloggte Nutzer
+### Cache generation: No cache generation by logged in users
 
 In aktivierter Form sorgt die Checkbox dafür, dass alle Blogleser _ausgenommen eingeloggte und bereits kommentierende Nutzer_ den Cache initialisieren dürfen und die zwischengespeicherte Version einer Blogseite angezeigt bekommen. Praktisch, wenn angemeldete Blog-Autoren und Administratoren beispielsweise die integrierte Admin-Bar oder Editieren-Links im Theme eingeblendet bekommen, die gewiss nicht zum Bestandteil der zwischengespeicherten Cache-Seite werden sollen.
 
@@ -27,7 +27,7 @@ Bei _APC_, _Memcached_ und _Festplatte_ als Caching-Methode muss zusätzlich zur
 
 ***
 
-### Cache-Generierung: Neue Kommentare leeren den Cache
+### Cache generation: Flush the cache at new comments
 
 Die aktivierte Option setzt den kompletten Cache-Bestand bei neuen Kommentaren zurück. Kann nützlich sein, um die dynamische Ausgabe der Kommentaranzahl pro Beitrag auf Blogseiten wie die Startseite, Archivseiten, etc. aktuell zu halten.
 
@@ -35,7 +35,7 @@ Die Funktion wird ausschließlich auf kleineren Projekten empfohlen, wo selten k
 
 ***
 
-### Cache-Ausnahmen: Post/Page-IDs
+### Cache exceptions: Post/Page-IDs
 
 Erweiterung der Ausnahmeliste für einzelne Blogseiten. Eine Komma-separierte Liste an Post- und/oder Page-IDs, die vom Cache ausgeschlossen werden sollen.
 
@@ -45,7 +45,7 @@ Integrierter Filter: <a href="https://gist.github.com/sergejmueller/6990637" tar
 
 ***
 
-### Cache-Ausnahmen: Browser User-Agents
+### Cache exceptions: Browser User-Agents
 
 Erweiterung der Ausnahmeliste für einzelne Browser. Komma-separierte Liste der <a href="http://de.wikipedia.org/wiki/User_Agent">User Agents</a> (gerne nur der wesentliche Teil des Strings), die vom Cache ausgeschlossen werden sollen.
 
@@ -53,7 +53,7 @@ _Beispiel: MSIE 6, Opera_
 
 ***
 
-### Quelltext-Minimierung
+### Cache minify
 
 Minimierung (<a href="http://en.wikipedia.org/wiki/Minification_(programming)">Minification</a>) der Browser-Ausgabe. Überflüssige Zeichen wie Umbrüche und HTML-Kommentare werden aus dem Quelltext entfernt. Geht die Darstellung der Blogseite stellenweise kaputt, (z.B. Adsense-Werbebanner sind verschwunden), gehört die Option entweder gänzlich deaktiviert oder nur auf HTML beschränkt.
 
