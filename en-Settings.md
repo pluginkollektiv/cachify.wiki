@@ -17,7 +17,7 @@ There are 4 methods for caching the content available. It should be noted that i
 
 ### Cache expiration
 
-Aufbewahrungsdauer der Inhalte im Cache in Stunden. Funktionsweise: Erreicht die Lebensdauer einer Webseite im Cache den festgelegten Zeitraum, wird dieser Eintrag aus dem Cache entfernt und durch aktuelleren Inhalt ersetzt. Bei CMS-Seiten lohnt sich eine Zahl im Monatsbereich. Eine _0_ (Null) bedeutet einen unbefristet gültigen Cache. Bei _Festplatte_ als Caching-Art kann diese Option aus technischen Gründen nicht berücksichtigt werden.
+The duration of the content in the cache in hours. How it works: If the lifetime of a web page in the cache reaches the time set, this entry is removed from the cache and replaced with more recent content. For CMS websites a number in the monthly range could be worthwhile. A _0_ (zero) means a time unlimited cache. If you use _Hard disk_ as a caching type, this option cann't be considered because of technical reasons.
 
 ***
 
