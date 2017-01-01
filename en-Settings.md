@@ -41,9 +41,9 @@ Die Funktion wird ausschließlich auf kleineren Projekten empfohlen, wo selten k
 
 Erweiterung der Ausnahmeliste für einzelne Blogseiten. Eine Komma-separierte Liste an Post- und/oder Page-IDs, die vom Cache ausgeschlossen werden sollen.
 
-_Beispiel: 1, 2, 3_
+_Example: 1, 2, 3_
 
-Integrierter Filter: <a href="https://gist.github.com/sergejmueller/6990637" target="_blank">cachify_skip_cache</a>
+Integrated filter: <a href="https://gist.github.com/sergejmueller/6990637" target="_blank">cachify_skip_cache</a>
 
 ***
 
@@ -51,7 +51,7 @@ Integrierter Filter: <a href="https://gist.github.com/sergejmueller/6990637" tar
 
 Erweiterung der Ausnahmeliste für einzelne Browser. Komma-separierte Liste der <a href="http://de.wikipedia.org/wiki/User_Agent">User Agents</a> (gerne nur der wesentliche Teil des Strings), die vom Cache ausgeschlossen werden sollen.
 
-_Beispiel: MSIE 6, Opera_
+_Example: MSIE 6, Opera_
 
 ***
 
@@ -59,7 +59,7 @@ _Beispiel: MSIE 6, Opera_
 
 Minimierung (<a href="http://en.wikipedia.org/wiki/Minification_(programming)">Minification</a>) der Browser-Ausgabe. Überflüssige Zeichen wie Umbrüche und HTML-Kommentare werden aus dem Quelltext entfernt. Geht die Darstellung der Blogseite stellenweise kaputt, (z.B. Adsense-Werbebanner sind verschwunden), gehört die Option entweder gänzlich deaktiviert oder nur auf HTML beschränkt.
 
-Integrierter Filter: _cachify_minify_ignore_tags_
+Integrated filter: _cachify_minify_ignore_tags_
 
 ***
 
