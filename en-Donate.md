@@ -1,4 +1,4 @@
-Language: [en](https://github.com/pluginkollektiv/cachify/wiki/en-Donate), [de](https://github.com/pluginkollektiv/cachify/wiki/de-Unterst%C3%BCtzung)
+Language: [[en|en Donate]], [[de|de Unterstützung]]
 
 The fact that professional and passionate (further) development of a plugin is associated with (time) effort is needless to say and should be clear to every user.
 
