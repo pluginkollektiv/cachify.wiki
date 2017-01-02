@@ -1,4 +1,4 @@
-Language: [en](https://github.com/pluginkollektiv/cachify/wiki/en-Functionality), [de](https://github.com/pluginkollektiv/cachify/wiki/de-Funktionsweise)
+Language: [[en|en Functionality]], [[de|de Funktionsweise]]
 
 Zwar bietet _Cachify_ nicht den Funktionsumfang einiger Monster-Plugins der Branche, das Caching-Plugin erfüllt jedoch den Zweck vollkommen und äußerst zuverlässig. Und das mit sehr minimalen Mitteln und überschaubarem Code. Dadurch bleibt es übersichtlich und schnell.
 
