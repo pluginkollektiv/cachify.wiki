@@ -1,4 +1,4 @@
-Language: [en](https://github.com/pluginkollektiv/cachify/wiki/en-Settings), [de](https://github.com/pluginkollektiv/cachify/wiki/de-Einstellungen)
+Language: [[en|en Settings]], [[de|de Einstellungen]]
 
 Einstellungsmöglichkeiten sind auf der Plugin-Optionsseite nach Wünschen und Gegebenheiten frei veränderbar. Nach dem Speichern der Optionen leert sich der Website-Cache und vorgenommene Einstellungen beginnen mit ihrer Wirkung. Nachfolgend werden einzelne Plugin-Optionen erklärt.
 
