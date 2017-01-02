@@ -285,6 +285,8 @@ if ( has_action('cachify_remove_post_cache') ) {
 <li><a target="_blank" href="https://plus.google.com/+SergejMüller/posts/JBYm89Meh61">Cachify Memcached vs. Cachify Festplatte</a></li>
 </ul>
 
+***
+
 # Sprungmarken
 * [[Funktionen|de Funktionen]]
 * [[Funktionsweise|de Funktionsweise]]
