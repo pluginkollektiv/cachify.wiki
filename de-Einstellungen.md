@@ -69,7 +69,7 @@ Integrierter Filter: _cachify_minify_ignore_tags_
 * [[Funktionen|de Funktionen]]
 * [[Funktionsweise|de Funktionsweise]]
 * [[Einstellungen|de Einstellungen]]
-* [[Caching-Methoden|de Caching-Methoden]]
+* [[Caching Methoden|de Caching Methoden]]
 * [[Unterstützung|de Unterstützung]]
 * [[Download|de Download]]
 * [[Häufige Fragen|de Häufige Fragen]]
