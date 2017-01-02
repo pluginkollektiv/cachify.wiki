@@ -1,4 +1,4 @@
-Language: [en](https://github.com/pluginkollektiv/cachify/wiki/en-FAQ), [de](https://github.com/pluginkollektiv/cachify/wiki/de-H%C3%A4ufige-Fragen)
+Language: [[en|en FAQ]], [[de|de Häufige Fragen]]
 
 The online manual didn't answer all the questions? Perhaps the following answers to the frequently asked questions could help.
 
