@@ -50,11 +50,11 @@ The dimension of the blogs that use this caching plugin is secondary: the goal i
 ***
 
 # Jumping marks
-* [Features](https://github.com/pluginkollektiv/cachify/wiki/en-Features)
-* [Functionality](https://github.com/pluginkollektiv/cachify/wiki/en-Functionality)
-* [Settings](https://github.com/pluginkollektiv/cachify/wiki/en-Settings)
-* [Cache Method](https://github.com/pluginkollektiv/cachify/wiki/en-Cache-Method)
-* [Donate](https://github.com/pluginkollektiv/cachify/wiki/en-Donate)
-* [Download](https://github.com/pluginkollektiv/cachify/wiki/en-Download)
-* [FAQ](https://github.com/pluginkollektiv/cachify/wiki/en-FAQ)
-* [Changelog](https://github.com/pluginkollektiv/cachify/wiki/en-Changelog)
+* [[Features|en Features]]
+* [[Functionality|en Functionality]]
+* [[Settings|en Settings]]
+* [[Cache Method|en Cache Method]]
+* [[Donate|en Donate]]
+* [[Download|en Download]]
+* [[FAQ|en FAQ]]
+* [[Changelog|en Changelog]]
