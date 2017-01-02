@@ -289,7 +289,7 @@ if ( has_action('cachify_remove_post_cache') ) {
 * [[Funktionen|de Funktionen]]
 * [[Funktionsweise|de Funktionsweise]]
 * [[Einstellungen|de Einstellungen]]
-* [[Caching Methoden|de Caching-Methoden]]
+* [[Caching Methoden|de Caching Methoden]]
 * [[Unterstützung|de Unterstützung]]
 * [[Download|de Download]]
 * [[Häufige Fragen|de Häufige Fragen]]
