@@ -1,4 +1,4 @@
-Language: [en](https://github.com/pluginkollektiv/cachify/wiki/en-Features), [de](https://github.com/pluginkollektiv/cachify/wiki/de-Funktionen)
+Language: [[en|en Features]], [[de|de Funktionen]]
 
 Warum ausgerechnet Cachify? Mehrere Gründe sprechen dafür:
 
