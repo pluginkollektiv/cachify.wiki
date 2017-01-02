@@ -1,4 +1,4 @@
-Language: [en](https://github.com/pluginkollektiv/cachify/wiki), [de](https://github.com/pluginkollektiv/cachify/wiki/de-Home)
+Language: [[en|Home]], [[de|de Home]]
 
 Cachify is the mature, free caching plugin for WordPress, which increases blog performance and reduces database queries.
 
