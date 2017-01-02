@@ -4,7 +4,7 @@ Einstellungsmöglichkeiten sind auf der Plugin-Optionsseite nach Wünschen und G
 
 ***
 
-### Cache-Aufbewahrungsort
+### Cache-Methode
 
 Es sind 4 Methoden für die Zwischenspeicherung der Inhalte verfügbar. Zu beachten ist, dass bei _APC_, _Memcached_ und _Festplatte_ diverse Anpassungen an Server-Konfigurationsdateien notwendig sind (siehe [hier](https://github.com/pluginkollektiv/cachify/wiki/de-Caching-Methoden)).
 
