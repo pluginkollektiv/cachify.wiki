@@ -2,7 +2,7 @@ Language: [[en|en Cache Method]], [[de|de Caching Methoden]]
 
 Inhaltsverzeichnis:
 * [[Datenbank|de Caching Methoden#datenbank]]
-* [[APC (Alternative PHP Cache)|de Caching Methoden#apc (alternative php cache)]]
+* [[APC (Alternative PHP Cache)|de Caching Methoden#apc alternative php cache]]
 * [[Memcached (nur für Nginx)|de Caching Methoden#memcached (nur für nginx)]]
 * [[Festplatte (HDD Cache)|de Caching Methoden#festplatte (hdd cache)]]
 * [[Steuerung der Cache-Leerung bei Artikel-Updates|de Caching Methoden#steuerung der cache-leerung bei artikel-updates]]
