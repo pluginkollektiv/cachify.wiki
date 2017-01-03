@@ -29,6 +29,66 @@ No system file extension required.
 
 ### Memcached (Nginx only)
 
+In Verbindung mit dem Webserver stellt _Cachify_ eine weitere Caching-Methode zur Verfügung: Memcached. Nach der Auswahl der Plugin-Option (soweit verfügbar) und Anpassung der Nginx-Konfigurationsdatei glänzt die Technik mit ihrer überragenden Geschwindigkeit, da der Cache vom Plugin im Arbeitsspeicher (RAM) des Servers ablegt und vom Webserver (Nginx) direkt an den Browser ausgeliefert wird.
+
+A cache delivery cann't be faster and more straightforward. Perfect teamwork between web server and memcached.
+
+Extension of the Nginx configuration file (https://gist.github.com/sergejmueller/6113816#file-gistfile1-txt)
+
+```
+## GZIP
+gzip_static on;
+
+## CHARSET
+charset utf-8;
+
+## INDEX LOCATION
+location / {
+	error_page 404 405 = @nocache;﻿
+ 
+	if ( $query_string ) {
+		return 405;
+	}
+	if ( $request_method = POST ) {
+		return 405;
+	}
+	if ( $request_uri ~ "/wp-" ) {
+		return 405;
+	}
+	if ( $http_cookie ~ (wp-postpass|wordpress_logged_in|comment_author)_ ) {
+		return 405;
+	}
+
+	default_type text/html;
+	add_header X-Powered-By Cachify;
+	set $memcached_key $host$uri;
+	memcached_pass localhost:11211;
+}
+
+## NOCACHE LOCATION
+location @nocache {
+	try_files $uri $uri/ /index.php?$args;
+}
+
+```
+
+_Hinweise zu Nginx-Anpassungen_
+
+* Bei Domains mit [FQDN](http://en.wikipedia.org/wiki/Fully_qualified_domain_name) muss die Nginx-Variable $host gegen $http_host getauscht werden.
+
+#### Warum nur für Nginx?
+
+* Apache bringt keine direkte Verknüpfung zu Memcached mit – ein Umweg über eine PHP-Datei müsste erfolgen (Analog zu _Cachify_ APC), um von dort aus auf Caching-Daten zuzugreifen und auszugeben. Manko: PHP-Interpreter wird gestartet und beansprucht zeitintensive Ausführungszeit.
+* Die Ausführungszeit verlangsamt sich zusätzlich, da ausgelesene Memcached-Daten vom PHP-Skript zunächst GZIP-komprimiert werden müssten, falls die Kompression auf der Serverebene abgestellt ist.
+* Memcache**d** (nicht Memcache) ist auf kaum einem Apache-Webserver installiert. Selbst große Hoster bieten das Modul nicht an, da zuverlässige und Nutzer-separierte Speicherverwaltung nicht sichergestellt werden kann.
+
+Nach zahlreichen Tests und Analysen steht fest, dass die Speicherung der Webseiten in Memcache in Verbindung mit einem Apache-Webserver keinen erwarteten Performance-Gewinn mit sich bringt – _Cachify HDD_ als Caching-Art ist in diesem Fall viel effizienter.
+
+Auf Webservern mit Nginx sieht es ganz anders aus: Nginx ist in der Lage auf Memcached-Bestand zuzugreifen und komprimiert auszuliefern. Ohne Zwischenschritte und in erwarteter Performance. Das Nginx-Modul [HttpMemcachedModule](http://wiki.nginx.org/HttpMemcachedModule) gehört stets zum Lieferumgang des Webservers (Nginx).
+
+#### Warum kein Memcache?
+Die Binary-Implementierung von Memcache (also nicht Memcached) ist extrem fehlerhaft, so dass Daten nicht zuverlässig aufbewahrt werden können.
+
 ***
 
 ### Hard disk (HDD Cache)
