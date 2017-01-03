@@ -24,11 +24,43 @@ No system file extension required.
 ***
 
 ### APC (Alternative PHP Cache)
+Ist APC (3.1.4 oder höher) als PHP-Erweiterung auf dem Server installiert, so steht innerhalb der Plugin-Einstellungen eine entsprechende Option zur Auswahl bereit. Nach der Aktivierung legt _Cachify_ die generierten HTML-Ansichten der aufgerufenen Blogseiten im Cache der PHP-Extension (Shared Memory) ab und benötigt beim Aufruf der Blog-Seiten keinerlei Datenbankanfragen sowie dynamische PHP-Befehle. Beim Abruf der Blogseiten aus dem APC-Cache ist die Reaktions- und Rückgabezeit des Servers überdurchschnittlich schnell.
+
+Für den Zugriff auf den APC-Zwischenspeicher bringt _Cachify_ eine Vermittlungsdatei – liegend unter _plugins/cachify/apc/proxy.php_ – mit. Diese sogenannte Proxy-Datei analysiert den Cache-Vorrat auf die Existenz der aktuell aufgerufenen Webseite, liest den Inhalt im Erfolgsfall ein und sendet ihn direkt an den Browser.
+
+Die Ausgabedateien speichert _Cachify_ in GZIP-komprimierter Form ab, sodass keinerlei Prozesse für zusätzliche GZIP-Komprimierungen und DEFLATE-Vorgänge seitens Webserver notwendig sind. Das Caching-Plugin übernimmt die Kompression und die korrekte Ausgabe an den Server. Prozessor- und Speicherplatz-schonend.
+
+Die Einbindung der Proxy-Datei unterscheidet sich je nach Webserver. Im Grunde handelt es sich um einen _auto_prepend_file_ Aufruf für PHP-Dateien, welcher abhängig vom Hoster und vergebenen Privilegien in _.htaccess_ oder _php.ini_ eingebunden wird.
+
+Beispiel für _.htaccess_ (Apache):
+
+```
+<Files index.php>
+    php_value auto_prepend_file /pfad/plugins/cachify/apc/proxy.php
+</Files>
+```
+
+Beispiel für _nginx_-Instanzen:
+
+```
+location ~ .php {
+    include fastcgi_params;
+    fastcgi_pass 127.0.0.1:9000;
+    fastcgi_param PHP_VALUE auto_prepend_file=/pfad/plugins/cachify/apc/proxy.php;
+
+    location ~ /wp-admin/ {
+        include fastcgi_params;
+        fastcgi_pass 127.0.0.1:9000;
+        fastcgi_param PHP_VALUE auto_prepend_file=;
+    }
+}
+```
+
+Die Dateieinbindung dieser Art umgeht die zeitraubende Ausführung des nicht ganz “leichten” WordPress-Cores und spart alle Datenbankzugriffe ein. Positiver Nebeneffekt: Der WordPress-Quelltext bleibt unberührt und bleibt somit nach wie vor Upgrade-fähig.
 
 ***
 
 ### Memcached (Nginx only)
-
 _Cachify_ provides another caching method in conjunction with the Web server: Memcached. After selecting the plugin option (if available) and the customization of the Nginx configuration file, the technology shines with its outstanding speed because the cache is stored in the RAM of the server by the plugin and delivered directly to the browser by the web server (Nginx).
 
 A cache delivery cann't be faster and more straightforward. Perfect teamwork between web server and memcached.
@@ -92,7 +124,6 @@ The binary implementation of memcache is extremely poor so data can not be store
 ***
 
 ### Hard disk (HDD Cache)
-
 If the _hard disk_ is selected as the location for the cache _Cachify_ stores the generated HTML code of the requested blog pages on the HDD of the web server - one HTML file per web page.
 The server will make the redirections to the appropriate cache file. The startup of the PHP interpreter is completely eliminated und this provides an additional boost of performance.
 
