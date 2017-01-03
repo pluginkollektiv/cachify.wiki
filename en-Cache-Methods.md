@@ -32,7 +32,7 @@ Die Ausgabedateien speichert _Cachify_ in GZIP-komprimierter Form ab, sodass kei
 
 Die Einbindung der Proxy-Datei unterscheidet sich je nach Webserver. Im Grunde handelt es sich um einen _auto_prepend_file_ Aufruf für PHP-Dateien, welcher abhängig vom Hoster und vergebenen Privilegien in _.htaccess_ oder _php.ini_ eingebunden wird.
 
-Beispiel für _.htaccess_ (Apache):
+_.htaccess_ example (Apache):
 
 ```
 <Files index.php>
@@ -40,7 +40,7 @@ Beispiel für _.htaccess_ (Apache):
 </Files>
 ```
 
-Beispiel für _nginx_-Instanzen:
+Example for _nginx_ instances:
 
 ```
 location ~ .php {
@@ -56,7 +56,7 @@ location ~ .php {
 }
 ```
 
-Die Dateieinbindung dieser Art umgeht die zeitraubende Ausführung des nicht ganz “leichten” WordPress-Cores und spart alle Datenbankzugriffe ein. Positiver Nebeneffekt: Der WordPress-Quelltext bleibt unberührt und bleibt somit nach wie vor Upgrade-fähig.
+The file integration of this kind bypasses the time-consuming execution of the not quite "light" WordPress cores and saves all database accesses. Positive side effect: The WordPress source code remains unchanged and remains upgradeable.
 
 ***
 
