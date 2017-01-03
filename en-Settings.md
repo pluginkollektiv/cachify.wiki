@@ -6,7 +6,7 @@ Settings are adjustable on the plugin option page according to your wishes and c
 
 ### Cache method
 
-There are 4 methods for caching the content available. It should be noted that in the case of _APC_, _Memcached_ and _Hard disk_, various adaptations to server configuration files are necessary (see [here](https://github.com/pluginkollektiv/cachify/wiki/en-Cache-Method)).
+There are 4 methods for caching the content available. It should be noted that in the case of _APC_, _Memcached_ and _Hard disk_, various adaptations to server configuration files are necessary (see [[here|en Cache Methods]]).
 
 * _Database_ is always available.
 * _APC_ only with installed <a href="https://en.wikipedia.org/wiki/List_of_PHP_accelerators#Alternative_PHP_Cache_.28APC.29" target="_blank">Alternative PHP Cache</a> from version 3.1.4.
