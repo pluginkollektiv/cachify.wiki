@@ -125,7 +125,7 @@ if ( has_action('cachify_remove_post_cache') ) {
 * [[Features|en Features]]
 * [[Functionality|en Functionality]]
 * [[Settings|en Settings]]
-* [[Cache Methods|en Cache Method]]
+* [[Cache Methods|en Cache Methods]]
 * [[Donate|en Donate]]
 * [[Download|en Download]]
 * [[FAQ|en FAQ]]
