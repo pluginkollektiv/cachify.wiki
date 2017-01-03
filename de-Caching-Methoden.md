@@ -59,7 +59,7 @@ Die Dateieinbindung dieser Art umgeht die zeitraubende Ausführung des nicht gan
 ***
 
 ### Memcached (nur für Nginx)
-In Verbindung mit dem Webserver stellt _Cachify_ eine weitere Caching-Methode zur Verfügung: Memcached. Nach der Auswahl der Plugin-Option (soweit verfügbar) und Anpassung der Nginx-Konfigurationsdatei glänzt die Technik mit ihrer überragenden Geschwindigkeit, da der Cache vom Plugin im Arbeitsspeicher (RAM) des Servers ablegt und vom Webserver (Nginx) direkt an den Browser ausgeliefert wird.
+In Verbindung mit dem Webserver stellt _Cachify_ eine weitere Caching-Methode zur Verfügung: Memcached. Nach der Auswahl der Plugin-Option (soweit verfügbar) und der Anpassung der Nginx-Konfigurationsdatei glänzt die Technik mit ihrer überragenden Geschwindigkeit, da der Cache vom Plugin im Arbeitsspeicher (RAM) des Servers ablegt und vom Webserver (Nginx) direkt an den Browser ausgeliefert wird.
 
 Geschwinder und unkomplizierter kann eine Cache-Ausliferung nicht funktionieren. Perfektes Zusammenspiel zwischen Webserver und Memcached.
 
