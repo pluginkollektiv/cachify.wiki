@@ -8,7 +8,7 @@ Language: [[en|en Cache Method]], [[de|de Caching Methoden]]
 * [[Steuerung der Cache-Leerung bei Artikel-Updates|de Caching Methoden#steuerung der cache-leerung bei artikel-updates]]
 * [[Wissenswertes|de Caching Methoden#wissenswertes]]
 * [[Nutzung des Browser-Cache|de Caching Methoden#nutzung des browser-cache]]
-* [[Anpassung der robots.txt|de Caching Methoden#anpassung der robots.txt]]
+* [[Anpassung der robots.txt|de Caching Methoden#anpassung der robotstxt]]
 * [[Cache-Leerung aus Drittanwendungen|de Caching Methoden#cache-leerung aus drittanwendungen]]
 * [[Weiterführende Links mit Analysen|de Caching Methoden#weiterführende links mit analysen]]
 
