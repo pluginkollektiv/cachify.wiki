@@ -131,7 +131,7 @@ _Notes about Nginx customizations_
 
 * For domains with FQDN, the variable ${http_host} must be used instead of ${host}.
 
-#### Allgemeine Hinweise zu Cachify HDD
+#### General information about Cachify HDD
 
 * The HDD caching in _Cachify_ can only be selected and used with activated WordPress permalinks. A slash at the end of the permalink is also needed. For permalinks without slash at the end, the use of a [special](https://gist.github.com/sergejmueller/5398472) .htaccess snippets is required. The snippet code replaces the provided .htaccess entry above.
 * If the blog is located in a subdirectory and the associated _.htaccess_ is outside the blog directory, the path to the cache folder needs to be adjusted. [Examples as Gist] (https://gist.github.com/1949056).
