@@ -36,13 +36,13 @@ No system file extension required.
 If the _hard disk_ is selected as the location for the cache _Cachify_ stores the generated HTML code of the requested blog pages on the HDD of the web server - one HTML file per web page.
 The server will make the redirections to the appropriate cache file. The startup of the PHP interpreter is completely eliminated und this provides an additional boost of performance.
 
-Before the option is selected in the Cachify settings, a new folder called _cache_ with 777 as rights should be created in the WordPress directory wp-content (later also more restrictive if the functionality of the plugin is not affected). If this path already exists are only the permissions to control. The plugin will try to create the folder itself, but in the event of an error the script would end with a hint. For this reason prefer to prevent this.
+Before the option is selected in the Cachify settings, a new folder called _cache_ with 777 as rights should be created in the WordPress directory wp-content (later also more restrictive if the functionality of the plugin is not affected). If this path already exists the permissions are only to check. The plugin will try to create the folder itself, but in the event of an error the script would end with a hint. For this reason prefer to prevent this.
 
-Die Vermittlung zwischen dem Seitenaufruf im Browser und der existierenden Cache-Datei steuert der Webserver: Apache oder Nginx. Entsprechend gehört diese Aufgabe an den Server delegiert. Dies geschieht durch eine Erweiterung der Apache-Datei _.htaccess_ oder der [Nginx-Konfigurationsdatei](http://playground.ebiene.de/nginx-wordpress-optimieren/). Beispiele für Implementierungen folgen weiter unten.
+The Apache or Nginx web server controls the negotiation between the page call the browser made and the existing cache file. Correspondingly, this task is delegated to the server. This can be done by extending the Apache file _.htaccess_ or the [Nginx configuration file](http://playground.ebiene.de/nginx-wordpress-optimieren/). Examples of implementations follow below.
 
-Zusätzlich zu einer HTML-Variante der Webseiten fertigt _Cachify_ eine GZIP-komprimierte Version an. Der Server greift auf die komprimierte Datei zurück und verzichtet dabei auf die eigene, zeitaufwändige Kompression der Inhalte. Man spart dabei CPU-Last, da Dateien bereits (vor)komprimiert sind.
+In addition to a HTML version of the web pages, _Cachify_ creates a GZIP compressed version. The server accesses the compressed file and will not make its own time-consuming compression of the content. This saves CPU load because files are already compressed (before).
 
-Erweiterung der _.htaccess_ (Apache) (https://gist.github.com/sergejmueller/2027249#file-htaccess)
+_.htaccess_ Extension (Apache) (https://gist.github.com/sergejmueller/2027249#file-htaccess)
 
 ```
 # BEGINN CACHIFY
