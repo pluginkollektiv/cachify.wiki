@@ -36,7 +36,7 @@ No system file extension required.
 If the _hard disk_ is selected as the location for the cache _Cachify_ stores the generated HTML code of the requested blog pages on the HDD of the web server - one HTML file per web page.
 The server will make the redirections to the appropriate cache file. The startup of the PHP interpreter is completely eliminated und this provides an additional boost of performance.
 
-Bevor die Option in Cachify-Einstellungen ausgewählt ist, gehört im WordPress-Verzeichnis wp-content ein neuer Ordner namens cache mit 777 als Rechte angelegt (später gern auch kleiner, wenn die Funktionsweise des Plugins nicht beeinträchtigt wird). Existiert dieser Pfad bereits, sind nur die Berechtigungen zu kontrollieren. Das Plugin wird zwar versuchen, den Ordner selbst zu erzeugen, doch im Fehlerfall würde das Skript mit einem Hinweis aussteigen. Aus diesem Grund lieber vorsorgen.
+Before the option is selected in the Cachify settings, a new folder called _cache_ with 777 as rights should be created in the WordPress directory wp-content (later also more restrictive if the functionality of the plugin is not affected). If this path already exists are only the permissions to control. The plugin will try to create the folder itself, but in the event of an error the script would end with a hint. For this reason prefer to prevent this.
 
 Die Vermittlung zwischen dem Seitenaufruf im Browser und der existierenden Cache-Datei steuert der Webserver: Apache oder Nginx. Entsprechend gehört diese Aufgabe an den Server delegiert. Dies geschieht durch eine Erweiterung der Apache-Datei _.htaccess_ oder der [Nginx-Konfigurationsdatei](http://playground.ebiene.de/nginx-wordpress-optimieren/). Beispiele für Implementierungen folgen weiter unten.
 
