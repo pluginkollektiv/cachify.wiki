@@ -1,8 +1,16 @@
 Language: [[en|en Cache Method]], [[de|de Caching Methoden]]
 
 Inhaltsverzeichnis:
-[[Cache-Leerung aus Drittanwendungen|de Caching Methoden#cache-leerung-aus-drittanwendungen]]
-[[Weiterführende Links mit Analysen|de Caching Methoden#weiterführende links mit analysen]]
+* [[Datenbank|de Caching Methoden#datenbank]]
+* [[APC (Alternative PHP Cache)|de Caching Methoden#apc (alternative php cache)]]
+* [[Memcached (nur für Nginx)|de Caching Methoden#memcached (nur für nginx)]]
+* [[Festplatte (HDD Cache)|de Caching Methoden#festplatte (hdd cache)]]
+* [[Steuerung der Cache-Leerung bei Artikel-Updates|de Caching Methoden#steuerung der cache-leerung bei artikel-updates]]
+* [[Wissenswertes|de Caching Methoden#wissenswertes]]
+* [[Nutzung des Browser-Cache|de Caching Methoden#nutzung des browser-cache]]
+* [[Anpassung der robots.txt|de Caching Methoden#anpassung der robots.txt]]
+* [[Cache-Leerung aus Drittanwendungen|de Caching Methoden#cache-leerung aus drittanwendungen]]
+* [[Weiterführende Links mit Analysen|de Caching Methoden#weiterführende links mit analysen]]
 
 _Cachify_ kann den Webseiten-Cache mithilfe von 4 unterschiedlichen Cache-Techniken verwalten: Datenbank, APC, Memcached (nur unter Nginx) und Festplatte. Nachfolgend werden notwendige Anpassungen an Server-Systemdateien ausführlich beschrieben.
 
