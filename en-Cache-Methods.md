@@ -87,7 +87,8 @@ _Notes about .htaccess customizations_
 * Kommt es teilweise zu fehlerhaften Weiterleitungen innerhalb des Blogs, so kann die [Abschaltung](https://gist.github.com/sergejmueller/5398965) des _Apache Content Cache_ Abhilfe schaffen.
 * Ist in WordPress das WPTouch-Plugin (oder ein anderes Mobile-Plugin) installiert, müssen RewriteRules erweitert werden, siehe [Gist](https://gist.github.com/sergejmueller/a15b7377fde8453893f3).
 
-_Erweiterung der Nginx-Konfigurationsdatei_ (https://gist.github.com/sergejmueller/1939164#file-gistfile1-nginxconf)
+_Nginx configuration file extension_ (https://gist.github.com/sergejmueller/1939164#file-gistfile1-nginxconf)
+
 ```
 ## GZIP
 gzip_static on;
@@ -126,9 +127,9 @@ location ~ /wp-content/cache {
 }
 ```
 
-_Hinweise zu Nginx-Anpassungen_
+_Notes about Nginx customizations_
 
-* Bei Domains mit FQDN muss statt ${host} die Variable ${http_host} verwendet werden.
+* For domains with FQDN, the variable ${http_host} must be used instead of ${host}.
 
 #### Allgemeine Hinweise zu Cachify HDD
 
