@@ -53,7 +53,7 @@ The dimension of the blogs that use this caching plugin is secondary: the goal i
 * [[Features|en Features]]
 * [[Functionality|en Functionality]]
 * [[Settings|en Settings]]
-* [[Cache Method|en Cache Method]]
+* [[Cache Methods|en Cache Methods]]
 * [[Donate|en Donate]]
 * [[Download|en Download]]
 * [[FAQ|en FAQ]]
