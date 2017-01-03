@@ -1,5 +1,8 @@
 Language: [[en|en Cache Method]], [[de|de Caching Methoden]]
 
+Inhaltsverzeichnis:
+[[de|de Caching Methoden#Datenbank]]
+
 _Cachify_ kann den Webseiten-Cache mithilfe von 4 unterschiedlichen Cache-Techniken verwalten: Datenbank, APC, Memcached (nur unter Nginx) und Festplatte. Nachfolgend werden notwendige Anpassungen an Server-Systemdateien ausführlich beschrieben.
 
 ***
