@@ -217,9 +217,7 @@ _Hinweise zu Nginx-Anpassungen_
 
 ## Steuerung der Cache-Leerung bei Artikel-Updates
 
-Bei der Aktualisierung von Artikeln kann die notwendige Cache-Leerung manuell beeinflusst werden. Bis dato löschte _Cachify_ bei jedem Artikel-Update den gesamten Cache automatisch, um Inhalte mit durchgeführten Änderungen wirklich auf allen Webseiten der WordPress-Website aufzufrischen.
-
-Ab sofort können Autoren die Entscheidung treffen, ob nach der Speicherung der Artikeländerung nun der komplette Cachify-Cache oder nur der Cache der betroffenen Seite entfernt werden soll – praktisch, wenn die getätigte Änderung nur die eine Seite betrifft und keinerlei (optische) Auswirkung auf die restlichen Webseiten haben.
+Bei der Aktualisierung von Artikeln kann die notwendige Cache-Leerung manuell beeinflusst werden. Autoren können die Entscheidung treffen, ob nach der Speicherung der Artikeländerung der komplette Cachify-Cache oder nur der Cache der betroffenen Seite entfernt werden soll – praktisch, wenn die getätigte Änderung nur die eine Seite betrifft und keinerlei (optische) Auswirkungen auf die restlichen Webseiten haben.
 
 ![Cachify Publish-Status](https://github.com/pluginkollektiv/assets/blob/master/cachify/images/cachify-publish-status.png)
 _Cachify Cache-Status beim Update der Artikel_
@@ -229,7 +227,7 @@ Verfügbare Optionen in der Auswahlbox:
 * **Gesamtcache löschen** – leert den gesamten Cachify-Cache
 * **Seitencache löschen** – entfernt lediglich den Cache des Artikels
 
-Die Auswahl ist nur bei bereits veröffentlichten Artikeln, Seiten und Post Types zugänglich. Die zuletzt selektierte Option wird Nutzer-abhängig gespeichert und beim nächsten Aufruf der Artikel-Bearbeitungsseite vorausgewählt.
+Die Auswahl ist nur bei bereits veröffentlichten Artikeln, Seiten und Post Types zugänglich. Die zuletzt selektierte Option wird Benutzerabhängig  gespeichert und beim nächsten Aufruf der Artikel-Bearbeitungsseite vorausgewählt.
 
 ***
 
