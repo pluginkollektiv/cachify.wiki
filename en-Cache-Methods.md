@@ -1,8 +1,20 @@
-Language: [[en|en Cache Method]], [[de|de Caching Methoden]]
+Language: [[en|en Cache Methods]], [[de|de Caching Methoden]]
 
 # not finished!!!
 
 _Cachify_ can manage the web page cache using 4 different cache techniques: database, APC, memcached (Nginx only) and hard disk. In the following, necessary adjustments to server system files are described in detail.
+
+### Table of contents:
+* [[Database|en Cache Methods#database]]
+* [[APC (Alternative PHP Cache)|en Cache Methods#apc alternative php cache]]
+* [[Memcached (Nginx only)|en Cache Methods#memcached nginx only]]
+* [[Hard disk (HDD Cache)|en Cache Methods#hard disk hdd cache]]
+* [[Control of cache empties for article updates|en Cache Methods#control of cache empties for article updates]]
+* [[Worth knowing|en Cache Methods#worth knowing]]
+* [[Browser cache usage|en Cache Methods#browser cache usage]]
+* [[robots.txt adjustion|en Cache Methods#robotstxt adjustion]]
+* [[Cache emptying from third-party applications|en Cache Methods#cache emptying from third-party applications]]
+* [[Additional links with analyzes|en Cache Methods#additional links with analyzes]]
 
 ***
 
