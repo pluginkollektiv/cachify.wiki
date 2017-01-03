@@ -11,6 +11,22 @@ No system file extension required.
 
 ***
 
+### APC (Alternative PHP Cache)
+
+***
+
+### Memcached (Nginx only)
+
+***
+
+### Hard disk (HDD Cache)
+
+***
+
+## Steuerung der Cache-Leerung bei Artikel-Updates
+
+***
+
 ### Worth knowing
 
 Some additional information of the caching plugin.
