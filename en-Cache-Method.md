@@ -4,8 +4,12 @@ Language: [[en|en Cache Method]], [[de|de Caching Methoden]]
 
 _Cachify_ can manage the web page cache using 4 different cache techniques: database, APC, memcached (Nginx only) and hard disk. In the following, necessary adjustments to server system files are described in detail.
 
+***
+
 ### Database
 No system file extension required.
+
+***
 
 ### robots.txt adjustion
 To ensure that Google and other search engines don't index the static contents of the cache folder (otherwise duplicate content), the _robots.txt_ file in the main directory of a WordPress installation should be expanded by disallow the path to the cache file. A _robots.txt_ could be like this:
@@ -15,6 +19,8 @@ User-agent: *
 Disallow: /wp-content/cache/cachify/
 Allow: /
 ```
+
+***
 
 ### Cache emptying from third-party applications
 If the _Cachify_ cache should be emptied from WordPress third-party applications, executable actions are available within the plugin (_Cachify_ 2.0.3 or higher):
@@ -28,6 +34,8 @@ if ( has_action('cachify_remove_post_cache') ) {
     do_action('cachify_remove_post_cache', 123); // postID
 }
 ```
+
+***
 
 ### Additional links with analyzes
 <ul>
