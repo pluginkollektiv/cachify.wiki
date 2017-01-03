@@ -77,9 +77,9 @@ _.htaccess_ Extension (Apache) (https://gist.github.com/sergejmueller/2027249#fi
 # END CACHIFY
 ```
 
-_.htaccess_-Erweiterung für Seiten die sowohl unter `http` als auch `https` erreichbar sind: (https://gist.github.com/mcguffin/31f80070d631d56da23cefb4ef1b6649)
+_.htaccess_ extension for websites that can be reached under both `http` and` https`: (https://gist.github.com/mcguffin/31f80070d631d56da23cefb4ef1b6649)
 
-_Hinweise zu .htaccess Anpassungen_
+_Notes about .htaccess customizations_
 
 * Innerhalb der _.htaccess_ besitzt die obige Erweiterung eine höhere Priorität und muss daher oberhalb der WordPress Rewrite-Regeln (markiert meist durch _# BEGIN WordPress … # END WordPress_) platziert werden.
 * Einige (wenige) Hoster (domainFACTORY und 1und1 gehören dazu) stellen die Apache-Variable _%{DOCUMENT_ROOT}_ nicht zur Verfügung. Das führt zu einem unvollständigen Datei-Pfad. In solchen Fällen bitte den Document-Pfad manuell (statt Variable) voranstellen, siehe Anleitung [DOCUMENT_ROOT in .htaccess durch Serverpfad ersetzen](http://domainhostinfo.de/so-funktioniert-cachify-auch-bei-domainfactory/).
