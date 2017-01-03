@@ -29,7 +29,7 @@ No system file extension required.
 
 ### Memcached (Nginx only)
 
-In Verbindung mit dem Webserver stellt _Cachify_ eine weitere Caching-Methode zur Verfügung: Memcached. Nach der Auswahl der Plugin-Option (soweit verfügbar) und Anpassung der Nginx-Konfigurationsdatei glänzt die Technik mit ihrer überragenden Geschwindigkeit, da der Cache vom Plugin im Arbeitsspeicher (RAM) des Servers ablegt und vom Webserver (Nginx) direkt an den Browser ausgeliefert wird.
+_Cachify_ provides another caching method in conjunction with the Web server: Memcached. After selecting the plugin option (if available) and the customization of the Nginx configuration file, the technology shines with its outstanding speed because the cache is stored in the RAM of the server by the plugin and delivered directly to the browser by the web server (Nginx).
 
 A cache delivery cann't be faster and more straightforward. Perfect teamwork between web server and memcached.
 
@@ -72,11 +72,11 @@ location @nocache {
 
 ```
 
-_Hinweise zu Nginx-Anpassungen_
+_Notes about Nginx customizations_
 
-* Bei Domains mit [FQDN](http://en.wikipedia.org/wiki/Fully_qualified_domain_name) muss die Nginx-Variable $host gegen $http_host getauscht werden.
+* For domains with [FQDN](http://en.wikipedia.org/wiki/Fully_qualified_domain_name), the variable ${http_host} must be used instead of ${host}.
 
-#### Warum nur für Nginx?
+#### Why only for Nginx?
 
 * Apache bringt keine direkte Verknüpfung zu Memcached mit – ein Umweg über eine PHP-Datei müsste erfolgen (Analog zu _Cachify_ APC), um von dort aus auf Caching-Daten zuzugreifen und auszugeben. Manko: PHP-Interpreter wird gestartet und beansprucht zeitintensive Ausführungszeit.
 * Die Ausführungszeit verlangsamt sich zusätzlich, da ausgelesene Memcached-Daten vom PHP-Skript zunächst GZIP-komprimiert werden müssten, falls die Kompression auf der Serverebene abgestellt ist.
@@ -86,8 +86,8 @@ Nach zahlreichen Tests und Analysen steht fest, dass die Speicherung der Webseit
 
 Auf Webservern mit Nginx sieht es ganz anders aus: Nginx ist in der Lage auf Memcached-Bestand zuzugreifen und komprimiert auszuliefern. Ohne Zwischenschritte und in erwarteter Performance. Das Nginx-Modul [HttpMemcachedModule](http://wiki.nginx.org/HttpMemcachedModule) gehört stets zum Lieferumgang des Webservers (Nginx).
 
-#### Warum kein Memcache?
-Die Binary-Implementierung von Memcache (also nicht Memcached) ist extrem fehlerhaft, so dass Daten nicht zuverlässig aufbewahrt werden können.
+#### Why not memcache?
+The binary implementation of memcache is extremely poor so data can not be stored reliably.
 
 ***
 
