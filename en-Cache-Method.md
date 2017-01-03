@@ -15,8 +15,8 @@ No system file extension required.
 
 Some additional information of the caching plugin.
 
-![Cachify size on the dashboard](https://github.com/pluginkollektiv/assets/blob/master/cachify/images/cachify-cache-size.png)
-Cachify cache size on the dashboard
+![Cachify size on the Dashboard](https://github.com/pluginkollektiv/assets/blob/master/cachify/images/cachify-cache-size.png)
+Cachify cache size on the Dashboard
 
 ***
 
