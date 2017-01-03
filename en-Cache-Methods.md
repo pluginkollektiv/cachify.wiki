@@ -1,7 +1,5 @@
 Language: [[en|en Cache Methods]], [[de|de Caching Methoden]]
 
-# not finished!!!
-
 _Cachify_ can manage the web page cache using 4 different cache techniques: database, APC, memcached (Nginx only) and hard disk. In the following, necessary adjustments to server system files are described in detail.
 
 ### Table of contents:
