@@ -81,11 +81,11 @@ _.htaccess_ extension for websites that can be reached under both `http` and` ht
 
 _Notes about .htaccess customizations_
 
-* Innerhalb der _.htaccess_ besitzt die obige Erweiterung eine höhere Priorität und muss daher oberhalb der WordPress Rewrite-Regeln (markiert meist durch _# BEGIN WordPress … # END WordPress_) platziert werden.
-* Einige (wenige) Hoster (domainFACTORY und 1und1 gehören dazu) stellen die Apache-Variable _%{DOCUMENT_ROOT}_ nicht zur Verfügung. Das führt zu einem unvollständigen Datei-Pfad. In solchen Fällen bitte den Document-Pfad manuell (statt Variable) voranstellen, siehe Anleitung [DOCUMENT_ROOT in .htaccess durch Serverpfad ersetzen](http://domainhostinfo.de/so-funktioniert-cachify-auch-bei-domainfactory/).
-* Änderungen an der Datei _.htaccess_ können nicht vorgenommen werden, wenn PHP als _fcgi_ ausgeführt wird.
-* Kommt es teilweise zu fehlerhaften Weiterleitungen innerhalb des Blogs, so kann die [Abschaltung](https://gist.github.com/sergejmueller/5398965) des _Apache Content Cache_ Abhilfe schaffen.
-* Ist in WordPress das WPTouch-Plugin (oder ein anderes Mobile-Plugin) installiert, müssen RewriteRules erweitert werden, siehe [Gist](https://gist.github.com/sergejmueller/a15b7377fde8453893f3).
+* Within the _.htaccess_, the above extension has a higher priority and must be placed above the WordPress Rewrite rules (marked mostly by _# BEGIN WordPress … # END WordPress_).
+* Some (few) hosters (like domainFACTORY and 1und1) do not provide the Apache variable _%{DOCUMENT_ROOT}_. This results in an incomplete file path. In such cases, please manually prepend the document path (instead of a variable), see instructions [DOCUMENT_ROOT in .htaccess with server path replace](http://domainhostinfo.de/so-funktioniert-cachify-auch-bei-domainfactory/).
+* Changes to the _.htaccess_ file can not be made if PHP is run as _fcgi_.
+* If there are partial errors in the redirects within the blog, the [shutdown](https://gist.github.com/sergejmueller/5398965) of the _Apache Content Cache_ can help.
+* If the WPTouch plugin (or another mobile plugin) is installed in WordPress, RewriteRules must be extended, see [Gist](https://gist.github.com/sergejmueller/a15b7377fde8453893f3).
 
 _Nginx configuration file extension_ (https://gist.github.com/sergejmueller/1939164#file-gistfile1-nginxconf)
 
