@@ -23,7 +23,19 @@ No system file extension required.
 
 ***
 
-## Steuerung der Cache-Leerung bei Artikel-Updates
+## Control of cache empties for article updates
+
+The necessary cache drain can be manually controlled when updating article. Authors can decide whether the entire Cachify cache or only the cache for the affected page should be removed after the article change has been saved - practically if the change made modifications only for one page and has no (optical) effect on the orher pages.
+
+![Cachify Publish-Status](https://github.com/pluginkollektiv/assets/blob/master/cachify/images/cachify-publish-status.png)
+_Cachify cache status when updating articles_
+
+Available options in the selection box:
+
+* **Remove Total cache** – Empties the entire Cachify cache
+* **Remove Page cache** – Removes only the cache of the article
+
+The selection is only available for already published articles, pages and posttypes. The last selected option is stored user-dependent and preselected the next time the article edit page is accessed.
 
 ***
 
