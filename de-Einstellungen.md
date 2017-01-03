@@ -6,7 +6,7 @@ Einstellungsmöglichkeiten sind auf der Plugin-Optionsseite nach Wünschen und G
 
 ### Cache-Methode
 
-Es sind 4 Methoden für die Zwischenspeicherung der Inhalte verfügbar. Zu beachten ist, dass bei _APC_, _Memcached_ und _Festplatte_ diverse Anpassungen an Server-Konfigurationsdateien notwendig sind (siehe [[hier|de Caching Methoden]]).
+Es sind 4 Methoden für die Zwischenspeicherung der Inhalte verfügbar. Zu beachten ist, dass bei _APC_, _Memcached_ und _Festplatte_ diverse Anpassungen an Server-Konfigurationsdateien notwendig sind (siehe dazu [[hier|de Caching Methoden]]).
 
 * _Datenbank_ steht immer zur Verfügung.
 * _APC_ nur bei installiertem <a href="http://de.wikipedia.org/wiki/Alternative_PHP_Cache" target="_blank">Alternative PHP Cache</a> ab Version 3.1.4.
