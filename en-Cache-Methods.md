@@ -82,9 +82,9 @@ _Notes about Nginx customizations_
 * Die Ausführungszeit verlangsamt sich zusätzlich, da ausgelesene Memcached-Daten vom PHP-Skript zunächst GZIP-komprimiert werden müssten, falls die Kompression auf der Serverebene abgestellt ist.
 * Memcache**d** (nicht Memcache) ist auf kaum einem Apache-Webserver installiert. Selbst große Hoster bieten das Modul nicht an, da zuverlässige und Nutzer-separierte Speicherverwaltung nicht sichergestellt werden kann.
 
-Nach zahlreichen Tests und Analysen steht fest, dass die Speicherung der Webseiten in Memcache in Verbindung mit einem Apache-Webserver keinen erwarteten Performance-Gewinn mit sich bringt – _Cachify HDD_ als Caching-Art ist in diesem Fall viel effizienter.
+After numerous tests and analyzes it is clear that the storage of the web pages in Memcache in connection with an Apache web server doesn't lead to an expected performance gain - _Cachify HDD_ as a caching type is much more efficient in this case.
 
-Auf Webservern mit Nginx sieht es ganz anders aus: Nginx ist in der Lage auf Memcached-Bestand zuzugreifen und komprimiert auszuliefern. Ohne Zwischenschritte und in erwarteter Performance. Das Nginx-Modul [HttpMemcachedModule](http://wiki.nginx.org/HttpMemcachedModule) gehört stets zum Lieferumgang des Webservers (Nginx).
+It looks quite different on web servers with Nginx: Nginx is able to access the memcached inventory and deliver it in compressed form. Without intermediate steps and in expected performance. The Nginx module [HttpMemcachedModule](http://wiki.nginx.org/HttpMemcachedModule) is always a part of a web server installation (Nginx).
 
 #### Why not memcache?
 The binary implementation of memcache is extremely poor so data can not be stored reliably.
