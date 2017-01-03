@@ -136,10 +136,8 @@ _Notes about Nginx customizations_
 * The HDD caching in _Cachify_ can only be selected and used with activated WordPress permalinks. A slash at the end of the permalink is also needed. For permalinks without slash at the end, the use of a [special](https://gist.github.com/sergejmueller/5398472) .htaccess snippets is required. The snippet code replaces the provided .htaccess entry above.
 * If the blog is located in a subdirectory and the associated _.htaccess_ is outside the blog directory, the path to the cache folder needs to be adjusted. [Examples as Gist] (https://gist.github.com/1949056).
 * Due to technical reasons, this caching method can not automatically respect the plugin setting _No cache generation by logged in users_. If you want to display the cached version of the blog pages to _logged in and commenting users_ in WordPress, the two lines with the cookie query (_RewriteCond %{HTTP_COOKIE}_) must be excluded (# in front of it) in the code above. The option _No cache generation by logged in users_ must remain activated.
-
-
-* Die eingestellte Cache-Gültigkeitsdauer kann nicht einbezogen werden. Muss der Cache-Bestand in bestimmten Zeitabständen geleert werden, so empfiehlt sich der Aufruf einer präparierten [PHP-Datei](https://gist.github.com/sergejmueller/5412991) per Cronjob.
-* Dadurch, dass _Cachify HDD_ auf PHP verzichtet und die WordPress-Ausführung umgeht, können bei dieser Methode keine geplanten WordPress-Beiträge ausgeführt werden. Eine brauchbare Alternative wäre der Aufruf der WordPress-Datei _wp-cron.php_ (zu lokalisieren im Hauptverzeichnis der WordPress-Instanz) mithilfe eines Server-Cronjobs (Hoster fragen) oder eines Dienstleisters wie z.B. _cronjob.de_
+* The adjusted cache expiration can not be considered. If the cache stock has to be emptied at certain time intervals, then it is recommended to call a prepared [PHP file] (https://gist.github.com/sergejmueller/5412991) by a cronjob.
+* Due to the fact that _Cachify HDD_ does not use PHP and the WordPress execution is bypassed, no sheduled WordPress posts can be executed with this method. A useful alternative would be to call the WordPress file _wp-cron.php_ (to be located in the main directory of the WordPress instance) by using a server cronjob (ask host) or a service provider like _cronjob.de_
 
 ***
 
