@@ -64,6 +64,7 @@ In Verbindung mit dem Webserver stellt _Cachify_ eine weitere Caching-Methode zu
 Geschwinder und unkomplizierter kann eine Cache-Ausliferung nicht funktionieren. Perfektes Zusammenspiel zwischen Webserver und Memcached.
 
 Erweiterung der Nginx-Konfigurationsdatei (https://gist.github.com/sergejmueller/6113816#file-gistfile1-txt)
+
 ```
 ## GZIP
 gzip_static on;
@@ -175,6 +176,7 @@ _Hinweise zu .htaccess Anpassungen_
 * Ist in WordPress das WPTouch-Plugin (oder ein anderes Mobile-Plugin) installiert, müssen RewriteRules erweitert werden, siehe [Gist](https://gist.github.com/sergejmueller/a15b7377fde8453893f3).
 
 _Erweiterung der Nginx-Konfigurationsdatei_ (https://gist.github.com/sergejmueller/1939164#file-gistfile1-nginxconf)
+
 ```
 ## GZIP
 gzip_static on;
@@ -215,7 +217,7 @@ location ~ /wp-content/cache {
 
 _Hinweise zu Nginx-Anpassungen_
 
-* Bei Domains mit FQDN muss statt ${host} die Variable ${http_host} verwendet werden.
+* Bei Domains mit [FQDN](http://en.wikipedia.org/wiki/Fully_qualified_domain_name) muss statt ${host} die Variable ${http_host} verwendet werden.
 
 #### Allgemeine Hinweise zu Cachify HDD
 
