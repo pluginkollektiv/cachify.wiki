@@ -133,9 +133,12 @@ _Notes about Nginx customizations_
 
 #### Allgemeine Hinweise zu Cachify HDD
 
-* Das HDD-Caching in _Cachify_ kann nur bei aktivierten WordPress-Permalinks ausgewählt und genutzt werden. Ein Schrägstrich am Ende des Permalinks wird ebenfalls vorausgesetzt. Für Permalinks ohne Slash am Ende ist die Nutzung eines [speziellen](https://gist.github.com/sergejmueller/5398472) .htaccess-Snippets vonnöten. Der Snippet-Code ersetzt den oben vorgestellten .htaccess-Eintrag.
-* Befindet sich der Blog in einem Unterverzeichnis und die dazugehörige _.htaccess_ außerhalb des Blog-Verzeichnisses, gehört der Pfad zum Cache-Ordner angepasst. [Beispiele als Gist](https://gist.github.com/1949056).
-* Aus technischen Gründen kann bei dieser Caching-Methode die Plugin-Einstellung _Kein Cache für eingeloggte bzw. kommentierende Nutzer nicht automatisch berücksichtigt werden. Sollen in WordPress angemeldete und kommentierende Nutzer_ ebenfalls die Cache-Version der Blogseiten angezeigt bekommen, müssen im obigen Code die beiden Zeilen mit der Cookie-Abfrage (_RewriteCond %{HTTP_COOKIE}_) einkommentiert werden (Raute davor stellen). Die Option _Kein Cache für eingeloggte bzw. kommentierende Nutzer_ muss dennoch aktiviert bleiben.
+* The HDD caching in _Cachify_ can only be selected and used with activated WordPress permalinks. A slash at the end of the permalink is also needed. For permalinks without slash at the end, the use of a [special](https://gist.github.com/sergejmueller/5398472) .htaccess snippets is required. The snippet code replaces the provided .htaccess entry above.
+* If the blog is located in a subdirectory and the associated _.htaccess_ is outside the blog directory, the path to the cache folder needs to be adjusted. [Examples as Gist] (https://gist.github.com/1949056).
+* Due to technical reasons, this caching method can not automatically respect the plugin setting _No cache generation by logged in users_.
+
+Aus technischen Gründen kann bei dieser Caching-Methode die Plugin-Einstellung _Kein Cache für eingeloggte bzw. kommentierende Nutzer nicht automatisch berücksichtigt werden. Sollen in WordPress angemeldete und kommentierende Nutzer_ ebenfalls die Cache-Version der Blogseiten angezeigt bekommen, müssen im obigen Code die beiden Zeilen mit der Cookie-Abfrage (_RewriteCond %{HTTP_COOKIE}_) einkommentiert werden (Raute davor stellen). Die Option _Kein Cache für eingeloggte bzw. kommentierende Nutzer_ muss dennoch aktiviert bleiben.
+
 * Die eingestellte Cache-Gültigkeitsdauer kann nicht einbezogen werden. Muss der Cache-Bestand in bestimmten Zeitabständen geleert werden, so empfiehlt sich der Aufruf einer präparierten [PHP-Datei](https://gist.github.com/sergejmueller/5412991) per Cronjob.
 * Dadurch, dass _Cachify HDD_ auf PHP verzichtet und die WordPress-Ausführung umgeht, können bei dieser Methode keine geplanten WordPress-Beiträge ausgeführt werden. Eine brauchbare Alternative wäre der Aufruf der WordPress-Datei _wp-cron.php_ (zu lokalisieren im Hauptverzeichnis der WordPress-Instanz) mithilfe eines Server-Cronjobs (Hoster fragen) oder eines Dienstleisters wie z.B. _cronjob.de_
 
