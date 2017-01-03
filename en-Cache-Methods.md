@@ -79,8 +79,8 @@ _Notes about Nginx customizations_
 #### Why only for Nginx?
 
 * Apache does not provide a direct link to Memcached - in order to access and output caching data a detour via a PHP file would have to be done (analog to _Cachify_ APC). Deficit: The PHP interpreter is started and demands time-intensive execution time.
-* Die Ausführungszeit verlangsamt sich zusätzlich, da ausgelesene Memcached-Daten vom PHP-Skript zunächst GZIP-komprimiert werden müssten, falls die Kompression auf der Serverebene abgestellt ist.
-* Memcache**d** (nicht Memcache) ist auf kaum einem Apache-Webserver installiert. Selbst große Hoster bieten das Modul nicht an, da zuverlässige und Nutzer-separierte Speicherverwaltung nicht sichergestellt werden kann.
+* The execution time also slows down in addition because the read-out memcached data would have to be compressed in GZIP from the PHP script if the compression on the server level is turned off.
+* Memcache**d** (not Memcache) is installed on barely an Apache web server. Even large hosters do not offer the module because reliable and user-separated memory management can not be ensured.
 
 After numerous tests and analyzes it is clear that the storage of the web pages in Memcache in connection with an Apache web server doesn't lead to an expected performance gain - _Cachify HDD_ as a caching type is much more efficient in this case.
 
