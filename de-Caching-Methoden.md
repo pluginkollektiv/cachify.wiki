@@ -2,8 +2,12 @@ Language: [[en|en Cache Method]], [[de|de Caching Methoden]]
 
 _Cachify_ kann den Webseiten-Cache mithilfe von 4 unterschiedlichen Cache-Techniken verwalten: Datenbank, APC, Memcached (nur unter Nginx) und Festplatte. Nachfolgend werden notwendige Anpassungen an Server-Systemdateien ausführlich beschrieben.
 
+***
+
 ### Datenbank
 Keine Erweiterung der Systemdatei vonnöten.
+
+***
 
 ### APC (Alternative PHP Cache)
 Ist APC (ab 3.1.4) als PHP-Erweiterung auf dem Server installiert, so steht innerhalb der Plugin-Einstellungen eine entsprechende Option zur Auswahl bereit. Nach der Aktivierung legt _Cachify_ die generierten HTML-Ansichten der aufgerufenen Blogseiten im Cache der PHP-Extension (Shared Memory) ab und benötigt beim Aufruf der Blog-Seiten keinerlei Datenbankanfragen sowie dynamische PHP-Befehle. Beim Abruf der Blogseiten aus dem APC-Cache ist die Reaktions- und Rückgabezeit des Servers überdurchschnittlich schnell.
@@ -39,6 +43,8 @@ location ~ .php {
 ```
 
 Die Dateieinbindung dieser Art umgeht die zeitraubende Ausführung des nicht ganz “leichten” WordPress-Cores und spart alle Datenbankzugriffe ein. Positiver Nebeneffekt: Der WordPress-Quelltext bleibt unberührt und bleibt somit nach wie vor Upgrade-fähig.
+
+***
 
 ### Memcached (nur für Nginx)
 In Verbindung mit dem Webserver stellt _Cachify_ eine weitere Caching-Methode zur Verfügung: Memcached. Nach der Auswahl der Plugin-Option (soweit verfügbar) und Anpassung der Nginx-Konfigurationsdatei glänzt die Technik mit ihrer überragenden Geschwindigkeit, da der Cache vom Plugin im Arbeitsspeicher (RAM) des Servers ablegt und vom Webserver (Nginx) direkt an den Browser ausgeliefert wird.
@@ -99,6 +105,8 @@ Auf Webservern mit Nginx sieht es ganz anders aus: Nginx ist in der Lage auf Mem
 
 #### Warum kein Memcache?
 Die Binary-Implementierung von Memcache (also nicht Memcached) ist extrem fehlerhaft, so dass Daten nicht zuverlässig aufbewahrt werden können.
+
+***
 
 ### Festplatte (HDD Cache)
 Ist _Festplatte_ als Aufbewahrungsort für Cache ausgewählt, legt _Cachify_ die generierten HTML-Ansichten der angeforderten Blogseiten auf der HDD des Webservers ab – pro Webseite eine HTML-Datei. Der Server übernimmt dabei die Umleitung auf die zuständige Cache-Datei. Der Start des PHP-Interpreters entfällt dabei gänzlich und sorgt somit für einen zusätzlichen Performance-Schub.
@@ -232,6 +240,8 @@ Einige Zusatzinformationen für die Arbeit mit dem Caching-Plugin.
 ![Cachify-Größe auf dem Dashboard](https://github.com/pluginkollektiv/assets/blob/master/cachify/images/cachify-cache-size.png)
 Cachify Cache-Größe auf dem Dashboard
 
+***
+
 ### Nutzung des Browser-Cache
 Auf Wunsch kann die HTML-Ausgabe der Blogseiten zusätzlich im Cache der Browser aufbewahrt werden – für einen frei wählbaren Zeitraum. Diese Technik eignet sich dann, wenn ein Projekt über wenig Dynamik verfügt (keine Kommentare, selten Artikel etc.). In solchen Fällen verfügt der Browser über eine lokale Kopie einer Blogseite, die nach definierter Zeit abläuft.
 
@@ -252,6 +262,8 @@ _Browser-Cache bei Nginx (platziert zwischen error_page und try_files)_
 expires 1h;
 ```
 
+***
+
 ### Anpassung der robots.txt
 Damit Google und andere Suchmaschinen den statischen Inhalt des Cache-Ordners nicht indexieren (führt sonst zum doppelten Content), sollte die im Hauptverzeichnis einer WordPress-Installation befindliche Datei _robots.txt_ erweitert werden, indem der Pfad zum Ordner mit Cache-Dateien gesperrt (disallow) wird. Und so könnte eine _robots.txt_ aussehen:
 
@@ -260,6 +272,8 @@ User-agent: *
 Disallow: /wp-content/cache/cachify/
 Allow: /
 ```
+
+***
 
 ### Cache-Leerung aus Drittanwendungen
 Für den Fall, dass der _Cachify_ Cache aus WordPress-Drittanwendungen geleert werden soll, stehen innerhalb des Plugins (ab _Cachify_ 2.0.3) ausführbare Aktionen zur Verfügung:
@@ -273,6 +287,8 @@ if ( has_action('cachify_remove_post_cache') ) {
     do_action('cachify_remove_post_cache', 123); // postID
 }
 ```
+
+***
 
 ### Weiterführende Links mit Analysen
 <ul>
