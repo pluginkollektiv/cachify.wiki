@@ -11,6 +11,37 @@ No system file extension required.
 
 ***
 
+### Worth knowing
+
+Some additional information of the caching plugin.
+
+![Cachify size on the dashboard](https://github.com/pluginkollektiv/assets/blob/master/cachify/images/cachify-cache-size.png)
+Cachify cache size on the dashboard
+
+***
+
+### Browser cache usage
+If desired, the HTML output of the blog pages can also be stored in the browser's cache - for an userdefinied period of time. This technique is suitable if a project has little dynamics (no comments, rare articles, etc.). In such cases, the browser has a local copy of a blog page that expires after a defined time.
+
+For example: For an one-hour browser cache the _.htaccess_ or Nginx server file must be completed as shown in the figure:
+
+_Browser cache in _.htaccess_ (Apache)_
+```
+<IfModule mod_expires.c>
+    <FilesMatch ".(html|html.gz)$">
+        ExpiresActive On
+        ExpiresDefault "access plus 1 hour"
+    </FilesMatch>
+</IfModule>
+```
+
+_Browser cache with Nginx (placed between error_page and try_files)_
+```
+expires 1h;
+```
+
+***
+
 ### robots.txt adjustion
 To ensure that Google and other search engines don't index the static contents of the cache folder (otherwise duplicate content), the _robots.txt_ file in the main directory of a WordPress installation should be expanded by disallow the path to the cache file. A _robots.txt_ could be like this:
 
