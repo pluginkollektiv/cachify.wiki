@@ -114,7 +114,7 @@ _Hinweise zu Nginx-Anpassungen_
 
 Nach zahlreichen Tests und Analysen steht fest, dass die Speicherung der Webseiten in Memcache in Verbindung mit einem Apache-Webserver keinen erwarteten Performance-Gewinn mit sich bringt – _Cachify HDD_ als Caching-Art ist in diesem Fall viel effizienter.
 
-Auf Webservern mit Nginx sieht es ganz anders aus: Nginx ist in der Lage auf Memcached-Bestand zuzugreifen und komprimiert auszuliefern. Ohne Zwischenschritte und in erwarteter Performance. Das Nginx-Modul [HttpMemcachedModule](http://wiki.nginx.org/HttpMemcachedModule) gehört stets zum Lieferumgang des Webservers (Nginx).
+Auf Webservern mit Nginx sieht es ganz anders aus: Nginx ist in der Lage auf den Memcached-Bestand zuzugreifen und komprimiert auszuliefern. Ohne Zwischenschritte und in erwarteter Performance. Das Nginx-Modul [HttpMemcachedModule](http://wiki.nginx.org/HttpMemcachedModule) gehört stets zum Lieferumgang des Webservers (Nginx).
 
 #### Warum kein Memcache?
 Die Binary-Implementierung von Memcache (also nicht Memcached) ist extrem fehlerhaft, so dass Daten nicht zuverlässig aufbewahrt werden können.
