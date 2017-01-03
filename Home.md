@@ -10,7 +10,7 @@ With an increasing number of dynamic widgets, templates and plugins, a WordPress
 * [[Features|en Features]]
 * [[Functionality|en Functionality]]
 * [[Settings|en Settings]]
-* [[Cache Method|en Cache Method]]
+* [[Cache Methods|en Cache Methods]]
 * [[Donate|en Donate]]
 * [[Download|en Download]]
 * [[FAQ|en FAQ]]
