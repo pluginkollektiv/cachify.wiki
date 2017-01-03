@@ -26,11 +26,11 @@ No system file extension required.
 ### APC (Alternative PHP Cache)
 If APC (3.1.4 or greater) is installed as PHP extension on the server, a corresponding option is available within the plugin settings. After activation, _Cachify_ stores the generated HTML of the called blog pages in the cache of the PHP extension (shared memory) and requires no database queries or dynamic PHP commands when requesting the blog pages. The response and return time of the server is above average when retrieving the blog pages from the APC cache.
 
-Für den Zugriff auf den APC-Zwischenspeicher bringt _Cachify_ eine Vermittlungsdatei – liegend unter _plugins/cachify/apc/proxy.php_ – mit. Diese sogenannte Proxy-Datei analysiert den Cache-Vorrat auf die Existenz der aktuell aufgerufenen Webseite, liest den Inhalt im Erfolgsfall ein und sendet ihn direkt an den Browser.
+To access the APC buffer _Cachify_ provides a mediation file - under _plugins/cachify/apc/proxy.php_. This so-called proxy file analyzes the cache supply for the existence of the currently called web page, reads the content in the case of success and sends it directly to the browser.
 
-Die Ausgabedateien speichert _Cachify_ in GZIP-komprimierter Form ab, sodass keinerlei Prozesse für zusätzliche GZIP-Komprimierungen und DEFLATE-Vorgänge seitens Webserver notwendig sind. Das Caching-Plugin übernimmt die Kompression und die korrekte Ausgabe an den Server. Prozessor- und Speicherplatz-schonend.
+_Cachify_ stores the output files in GZIP compressed form so that no processes are required for additional GZIP compression and DEFLATE operations on the web server. The caching plugin takes the compression and the correct output to the server. Processor and memory-saving.
 
-Die Einbindung der Proxy-Datei unterscheidet sich je nach Webserver. Im Grunde handelt es sich um einen _auto_prepend_file_ Aufruf für PHP-Dateien, welcher abhängig vom Hoster und vergebenen Privilegien in _.htaccess_ oder _php.ini_ eingebunden wird.
+The integration of the proxy file differs according to the web server. Basically it is a _auto_prepend_file_ call for PHP files which depending on the host and the given privileges is integrated in _.htaccess_ or _php.ini_.
 
 _.htaccess_ example (Apache):
 
