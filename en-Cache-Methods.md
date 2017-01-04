@@ -131,7 +131,8 @@ The Apache or Nginx web server controls the negotiation between the page call th
 
 In addition to a HTML version of the web pages, _Cachify_ creates a GZIP compressed version. The server accesses the compressed file and will not make its own time-consuming compression of the content. This saves CPU load because files are already compressed (before).
 
-_.htaccess_ Extension (Apache) (https://gist.github.com/sergejmueller/2027249#file-htaccess)
+**A description for only https and sites that are accessible via https and http follows below.**
+Extension of the _.htaccess_ (Apache), if the website is only accessible via http: (https://gist.github.com/sergejmueller/2027249#file-htaccess)
 
 ```
 # BEGINN CACHIFY
@@ -166,11 +167,13 @@ _.htaccess_ Extension (Apache) (https://gist.github.com/sergejmueller/2027249#fi
 # END CACHIFY
 ```
 
-_.htaccess_ extension for websites that can be reached under both `http` and` https`: (https://gist.github.com/mcguffin/31f80070d631d56da23cefb4ef1b6649)
+_.htaccess_ extension for websites that can be reached under both **`http` and` https`**: (https://gist.github.com/mcguffin/31f80070d631d56da23cefb4ef1b6649)
 
 _Notes about .htaccess customizations_
 
 * Within the _.htaccess_, the above extension has a higher priority and must be placed above the WordPress Rewrite rules (marked mostly by _# BEGIN WordPress … # END WordPress_).
+* If the website **is only accessible via SSL/TLS**, you must edit `/wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html` to /wp-content/cache/cachify/**https-**%{HTTP_HOST}%{REQUEST_URI}index.html
+
 * Some (few) hosters (like domainFACTORY and 1und1) do not provide the Apache variable _%{DOCUMENT_ROOT}_. This results in an incomplete file path. In such cases, please manually prepend the document path (instead of a variable), see instructions [DOCUMENT_ROOT in .htaccess with server path replace](http://domainhostinfo.de/so-funktioniert-cachify-auch-bei-domainfactory/).
 * Changes to the _.htaccess_ file can not be made if PHP is run as _fcgi_.
 * If there are partial errors in the redirects within the blog, the [shutdown](https://gist.github.com/sergejmueller/5398965) of the _Apache Content Cache_ can help.
