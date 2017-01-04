@@ -226,7 +226,7 @@ _Notes about Nginx customizations_
 * If the blog is located in a subdirectory and the associated _.htaccess_ is outside the blog directory, the path to the cache folder needs to be adjusted. [Examples as Gist] (https://gist.github.com/1949056).
 * Due to technical reasons, this caching method can not automatically respect the plugin setting _No cache generation by logged in users_. If you want to display the cached version of the blog pages to _logged in and commenting users_ in WordPress, the two lines with the cookie query (_RewriteCond %{HTTP_COOKIE}_) must be excluded (# in front of it) in the code above. The option _No cache generation by logged in users_ must remain activated.
 * The adjusted cache expiration can not be considered. If the cache stock has to be emptied at certain time intervals, then it is recommended to call a prepared [PHP file] (https://gist.github.com/sergejmueller/5412991) by a cronjob.
-* Due to the fact that _Cachify HDD_ does not use PHP and the WordPress execution is bypassed, no sheduled WordPress posts can be executed with this method. A useful alternative would be to call the WordPress file _wp-cron.php_ (to be located in the main directory of the WordPress instance) by using a server cronjob (ask host) or a service provider like _cronjob.de_.
+* Due to the fact that _Cachify HDD_ does not use PHP and the WordPress execution is bypassed, no sheduled WordPress posts can be executed with this method. A useful alternative would be to hit the WordPress file _wp-cron.php_ (to be located in the main directory of the WordPress instance) by using a server cronjob (ask host) or a service provider like _cronjob.de_.
 
 ***
 
