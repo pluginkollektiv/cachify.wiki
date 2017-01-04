@@ -130,7 +130,7 @@ Die Vermittlung zwischen dem Seitenaufruf im Browser und der existierenden Cache
 
 Zusätzlich zu einer HTML-Variante der Webseiten fertigt _Cachify_ eine GZIP-komprimierte Version an. Der Server greift auf die komprimierte Datei zurück und verzichtet dabei auf die eigene, zeitaufwändige Kompression der Inhalte. Man spart dabei CPU-Last, da Dateien bereits (vor)komprimiert sind.
 
-Erweiterung der _.htaccess_ (Apache), wenn die Wesite **nur über http** erreichbar ist - **Beschreibung für https bzw. https und http folgt weiter unten**: (https://gist.github.com/sergejmueller/2027249#file-htaccess)
+Erweiterung der _.htaccess_ (Apache), wenn die Website **nur über http** erreichbar ist - **Beschreibung für https bzw. https und http folgt weiter unten**: (https://gist.github.com/sergejmueller/2027249#file-htaccess)
 
 ```
 # BEGINN CACHIFY
@@ -170,6 +170,7 @@ _.htaccess_-Erweiterung für Websites, die sowohl unter `http` als auch `https` 
 _Hinweise zu .htaccess Anpassungen_
 
 * Innerhalb der _.htaccess_ besitzt die obige Erweiterung eine höhere Priorität und muss daher oberhalb der WordPress Rewrite-Regeln (markiert meist durch _# BEGIN WordPress … # END WordPress_) platziert werden.
+* Ist die Website nur über SSL/TLS erreichbar, so muss /wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html in /wp-content/cache/cachify/**https-**%{HTTP_HOST}%{REQUEST_URI}index.html abgeändert werden.
 * Einige (wenige) Hoster (domainFACTORY und 1und1 gehören dazu) stellen die Apache-Variable _%{DOCUMENT_ROOT}_ nicht zur Verfügung. Das führt zu einem unvollständigen Datei-Pfad. In solchen Fällen bitte den Document-Pfad manuell (statt Variable) voranstellen, siehe Anleitung [DOCUMENT_ROOT in .htaccess durch Serverpfad ersetzen](http://domainhostinfo.de/so-funktioniert-cachify-auch-bei-domainfactory/).
 * Änderungen an der Datei _.htaccess_ können nicht vorgenommen werden, wenn PHP als _fcgi_ ausgeführt wird.
 * Kommt es teilweise zu fehlerhaften Weiterleitungen innerhalb des Blogs, so kann die [Abschaltung](https://gist.github.com/sergejmueller/5398965) des _Apache Content Cache_ Abhilfe schaffen.
