@@ -1,4 +1,4 @@
-# [Home](https://github.com/pluginkollektiv/cachify/wiki)*
+# [Home](https://github.com/pluginkollektiv/cachify/wiki)
 
 # Deutsch (German)
 
