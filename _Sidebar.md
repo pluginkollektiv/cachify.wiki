@@ -14,7 +14,7 @@
 # [[English (Englisch)|Home]]
 
  * [[Features|en Features]]
- * [[Cache-Methods|en Cache Methods]]
+ * [[Cache Methods|en Cache Methods]]
  * [[Download|en Download]]
  * [[Settings|en Settings]]
  * [[Functionality|en Functionality]]
