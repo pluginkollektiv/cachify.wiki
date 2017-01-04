@@ -141,7 +141,7 @@ Erweiterung der _.htaccess_ (Apache) (https://gist.github.com/sergejmueller/2027
     # GZIP FILE
     <IfModule mod_mime.c>
         RewriteCond %{REQUEST_URI} /$
-        RewriteCond %{REQUEST_URI} !^/wp-admin/.*
+        RewriteCond %{REQUEST_URI} !^/(wp-admin|wp-content/cache)/.*
         RewriteCond %{REQUEST_METHOD} !=POST
         RewriteCond %{QUERY_STRING} =""
         RewriteCond %{HTTP_COOKIE} !(wp-postpass|wordpress_logged_in|comment_author)_
@@ -155,7 +155,7 @@ Erweiterung der _.htaccess_ (Apache) (https://gist.github.com/sergejmueller/2027
 
     # HTML FILE
     RewriteCond %{REQUEST_URI} /$
-    RewriteCond %{REQUEST_URI} !^/wp-admin/.*
+    RewriteCond %{REQUEST_URI} !^/(wp-admin|wp-content/cache)/.*
     RewriteCond %{REQUEST_METHOD} !=POST
     RewriteCond %{QUERY_STRING} =""
     RewriteCond %{HTTP_COOKIE} !(wp-postpass|wordpress_logged_in|comment_author)_
