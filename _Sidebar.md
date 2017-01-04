@@ -1,23 +1,23 @@
-# [Home](https://github.com/pluginkollektiv/cachify/wiki)
+# [[Home|Home]]
 
-# [Deutsch (German)](https://github.com/pluginkollektiv/cachify/wiki/de-Home)
+# [[Deutsch (German)|de Home]]
 
- * [Funktionen](https://github.com/pluginkollektiv/cachify/wiki/de-Funktionen)
- * [Caching Methoden](https://github.com/pluginkollektiv/cachify/wiki/de-Caching-Methoden)
- * [Download](https://github.com/pluginkollektiv/cachify/wiki/de-Download)
- * [Einstellungen](https://github.com/pluginkollektiv/cachify/wiki/de-Einstellungen)
- * [Funktionsweise](https://github.com/pluginkollektiv/cachify/wiki/de-Funktionsweise)
- * [Häufige-Fragen](https://github.com/pluginkollektiv/cachify/wiki/de-H%C3%A4ufige-Fragen)
- * [Unterstützung](https://github.com/pluginkollektiv/cachify/wiki/de-Unterst%C3%BCtzung)
- * [Versionsverlauf](https://github.com/pluginkollektiv/cachify/wiki/de-Versionsverlauf)
+ * [[Funktionen|de Funktionen]]
+ * [[Caching Methoden|de Caching Methoden]]
+ * [[Download|de Download]]
+ * [[Einstellungen|de Einstellungen]]
+ * [[Funktionsweise|de Funktionsweise]]
+ * [[Häufige-Fragen|de Häufige-Fragen]]
+ * [[Unterstützung|de Unterstützung]]
+ * [[Versionsverlauf|de Versionsverlauf]]
 
-# [English (Englisch)](https://github.com/pluginkollektiv/cachify/wiki)
+# [[English (Englisch)|Home]]
 
- * [Features](https://github.com/pluginkollektiv/cachify/wiki/en-Features)
- * [Cache-Methods](https://github.com/pluginkollektiv/cachify/wiki/en-Cache-Methods)
- * [Download](https://github.com/pluginkollektiv/cachify/wiki/en-Download)
- * [Settings](https://github.com/pluginkollektiv/cachify/wiki/en-Settings)
- * [Functionality](https://github.com/pluginkollektiv/cachify/wiki/en-Functionality)
- * [FAQ](https://github.com/pluginkollektiv/cachify/wiki/en-FAQ)
- * [Donate](https://github.com/pluginkollektiv/cachify/wiki/en-Donate)
- * [Changelog](https://github.com/pluginkollektiv/cachify/wiki/en-Changelog)
+ * [[Features|en Features]]
+ * [[Cache-Methods|en Cache Methods]]
+ * [[Download|en Download]]
+ * [[Settings|en Settings]]
+ * [[Functionality|en Functionality]]
+ * [[FAQ|en FAQ]]
+ * [[Donate|en Donate]]
+ * [[Changelog|en Changelog]]
