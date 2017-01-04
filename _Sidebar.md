@@ -1,6 +1,6 @@
 # [Home](https://github.com/pluginkollektiv/cachify/wiki)
 
-# Deutsch (German)
+# [Deutsch (German)](https://github.com/pluginkollektiv/cachify/wiki/de-Home)
 
  * [Funktionen](https://github.com/pluginkollektiv/cachify/wiki/de-Funktionen)
  * [Caching Methoden](https://github.com/pluginkollektiv/cachify/wiki/de-Caching-Methoden)
@@ -11,7 +11,7 @@
  * [Unterstützung](https://github.com/pluginkollektiv/cachify/wiki/de-Unterst%C3%BCtzung)
  * [Versionsverlauf](https://github.com/pluginkollektiv/cachify/wiki/de-Versionsverlauf)
 
-# English (Englisch)
+# [English (Englisch)](https://github.com/pluginkollektiv/cachify/wiki)
 
  * [Features](https://github.com/pluginkollektiv/cachify/wiki/en-Features)
  * [Cache-Methods](https://github.com/pluginkollektiv/cachify/wiki/en-Cache-Methods)
