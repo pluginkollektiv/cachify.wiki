@@ -165,7 +165,7 @@ Erweiterung der _.htaccess_ (Apache), wenn die Website **nur über http** erreic
 # END CACHIFY
 ```
 
-_.htaccess_-Erweiterung für Websites, die sowohl unter `http` als auch `https` erreichbar sind: (https://gist.github.com/mcguffin/31f80070d631d56da23cefb4ef1b6649)
+_.htaccess_-Erweiterung für Websites, die sowohl unter **`http` als auch `https`** erreichbar sind: (https://gist.github.com/mcguffin/31f80070d631d56da23cefb4ef1b6649)
 
 _Hinweise zu .htaccess Anpassungen_
 
