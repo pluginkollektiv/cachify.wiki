@@ -4,6 +4,11 @@ Hat das Online-Handbuch nicht alle Fragen beantwortet? Vielleicht helfen die nac
 
 ***
 
+### Keine Cache-Gültigkeit Option bei der Verwendung des HDD-Caches? ###
+Der Cache-Ablauf kann aus technischen Gründen nicht berücksichtigt werden. Falls der Cache-Bestand nach bestimmten Zeitintervallen geleert werden muss empfiehlt es sich eine PHP-Datei über einen Cronjob aufzurufen.
+
+***
+
 ### PHP Fatal error: Cannot use output buffering in output buffering display handlers in Unknown on line 0
 Nach der Inbetriebnahme des Caching-Plugins kann es zu abgebildeter Fehlermeldung kommen. Der Hinweis erscheint, weil keine Cache-Festplattendateien zur Ausgabe existieren. Das liegt vermutlich daran, dass _Cachify_ keine Files im Cache-Ordner ablegen konnte. Bitte Schreibrechte für den Cache-Ordner (zu finden im WordPress-Verzeichnis _wp-content_) prüfen und ggf. korrekt setzen.
 
