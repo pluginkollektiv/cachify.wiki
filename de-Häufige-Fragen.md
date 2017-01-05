@@ -4,7 +4,7 @@ Hat das Online-Handbuch nicht alle Fragen beantwortet? Vielleicht helfen die nac
 
 ***
 
-### Keine Cache-Gültigkeit Option bei der Verwendung des HDD-Caches? ###
+### Keine Cache-Gültigkeitsoption bei der Verwendung des HDD-Caches? ###
 Der Cache-Ablauf kann aus technischen Gründen nicht berücksichtigt werden. Falls der Cache-Bestand nach bestimmten Zeitintervallen geleert werden muss empfiehlt es sich eine PHP-Datei über einen Cronjob aufzurufen.
 
 ***
