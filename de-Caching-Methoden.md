@@ -131,6 +131,7 @@ Die Vermittlung zwischen dem Seitenaufruf im Browser und der existierenden Cache
 Zusätzlich zu einer HTML-Variante der Webseiten fertigt _Cachify_ eine GZIP-komprimierte Version an. Der Server greift auf die komprimierte Datei zurück und verzichtet dabei auf die eigene, zeitaufwändige Kompression der Inhalte. Man spart dabei CPU-Last, da Dateien bereits (vor)komprimiert sind.
 
 **Eine Beschreibung für nur https und Websites, die sowohl unter https und http erreichbar sind folgt weiter unten.**
+
 Erweiterung der _.htaccess_ (Apache), wenn die Website **nur über http** erreichbar ist: (https://gist.github.com/sergejmueller/2027249#file-htaccess)
 
 ```
@@ -166,7 +167,7 @@ Erweiterung der _.htaccess_ (Apache), wenn die Website **nur über http** erreic
 # END CACHIFY
 ```
 
-_.htaccess_-Erweiterung für Websites, die sowohl unter **`http` als auch `https`** erreichbar sind: (https://gist.github.com/mcguffin/31f80070d631d56da23cefb4ef1b6649)
+_.htaccess_-Erweiterung für Websites, die sowohl unter **http als auch https** erreichbar sind: (https://gist.github.com/mcguffin/31f80070d631d56da23cefb4ef1b6649)
 
 _Hinweise zu .htaccess Anpassungen_
 
