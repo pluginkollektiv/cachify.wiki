@@ -4,7 +4,7 @@ The online manual didn't answer all the questions? Perhaps the following answers
 
 ***
 
-### No cache expiration while using HDD cache? ###
+### No cache expiration option while using HDD cache? ###
 The cache expiration can not be considered due to technical reasons. If the cache stock has to be emptied at certain time intervals, then it is recommended to call a prepared PHP file by a cronjob.
 
 ***
