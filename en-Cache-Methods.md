@@ -132,7 +132,8 @@ The Apache or Nginx web server controls the negotiation between the page call th
 In addition to a HTML version of the web pages, _Cachify_ creates a GZIP compressed version. The server accesses the compressed file and will not make its own time-consuming compression of the content. This saves CPU load because files are already compressed (before).
 
 **A description for only https and sites that are accessible via https and http follows below.**
-Extension of the _.htaccess_ (Apache), if the website is only accessible via http: (https://gist.github.com/sergejmueller/2027249#file-htaccess)
+
+Extension of the _.htaccess_ (Apache), if the website is only **accessible via http**: (https://gist.github.com/sergejmueller/2027249#file-htaccess)
 
 ```
 # BEGINN CACHIFY
@@ -167,7 +168,7 @@ Extension of the _.htaccess_ (Apache), if the website is only accessible via htt
 # END CACHIFY
 ```
 
-_.htaccess_ extension for websites that can be reached under both **`http` and` https`**: (https://gist.github.com/mcguffin/31f80070d631d56da23cefb4ef1b6649)
+_.htaccess_ extension for websites that can be reached under both **http and https**: (https://gist.github.com/mcguffin/31f80070d631d56da23cefb4ef1b6649)
 
 _Notes about .htaccess customizations_
 
