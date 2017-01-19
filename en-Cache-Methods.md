@@ -34,7 +34,7 @@ _.htaccess_ example (Apache):
 
 ```
 <Files index.php>
-    php_value auto_prepend_file /pfad/plugins/cachify/apc/proxy.php
+    php_value auto_prepend_file /path/plugins/cachify/apc/proxy.php
 </Files>
 ```
 
@@ -44,7 +44,7 @@ Example for _nginx_ instances:
 location ~ .php {
     include fastcgi_params;
     fastcgi_pass 127.0.0.1:9000;
-    fastcgi_param PHP_VALUE auto_prepend_file=/pfad/plugins/cachify/apc/proxy.php;
+    fastcgi_param PHP_VALUE auto_prepend_file=/path/plugins/cachify/apc/proxy.php;
 
     location ~ /wp-admin/ {
         include fastcgi_params;
