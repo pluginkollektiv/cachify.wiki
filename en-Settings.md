@@ -5,7 +5,6 @@ Settings are adjustable on the plugin option page according to your wishes and c
 ***
 
 ### Cache method
-
 There are 4 methods for caching the content available. It should be noted that in the case of _APC_, _Memcached_ and _Hard disk_, various adaptations to server configuration files are necessary (see [[here|en Cache Methods]]).
 
 * _Database_ is always available.
@@ -16,13 +15,11 @@ There are 4 methods for caching the content available. It should be noted that i
 ***
 
 ### Cache expiration
-
 The duration of the content in the cache in hours. How it works: If the lifetime of a web page in the cache reaches the time set, this entry is removed from the cache and replaced with more recent content. For CMS websites a number in the monthly range could be worthwhile. A _0_ (zero) means a time unlimited cache. If you use _Hard disk_ as a caching type, this option cann't be considered because of technical reasons.
 
 ***
 
 ### Cache generation: No cache generation by logged in users
-
 When activated, the checkbox ensures that all blog readers _except logged in and already commented users_ are allowed to initialize the cache and get displayed the cached version of a blog page. Practically, for example if registered blog authors and administrators get displayed the integrated admin bar or edit links in the theme, which should certainly not be part of the cached page.
 
 Unchecked option means that logged in and commenting users will see identical output of the websites as ordinary visitors (so it will not differ and all look the same). Otherwise, registered and commenting users are not allowed to create or get delivered a cached variant of the page.
@@ -32,7 +29,6 @@ If you use _APC_, _Memcached_ or _Hard disk_ as a caching method, the server sys
 ***
 
 ### Cache generation: Flush the cache at new comments
-
 The activated option will reset the entire cache stock at new comments. Can be useful to keep the dynamic output of the comment count per post on blog pages such as the homepage, archive pages, etc. up-to-date.
 
 This feature is recommended only on smaller projects, where there is rare comment, since otherwise the Cachify cache would have to be rebuilt too often.
@@ -40,17 +36,15 @@ This feature is recommended only on smaller projects, where there is rare commen
 ***
 
 ### Cache exceptions: Post/Page-IDs
-
 Extension of the exception list for individual blog pages. A comma separated list of post and/pr page IDs that should be excluded from the cache.
 
 _Example: 1, 2, 3_
 
-Integrated filter: <a href="https://gist.github.com/sergejmueller/6990637" target="_blank">cachify_skip_cache</a>
+Integrated filter: [[cachify_skip_cache|en Hooks#cachify_skip_cache]]
 
 ***
 
 ### Cache exceptions: Browser User-Agents
-
 Extension of the exception list for individual browsers. Comma-separated list of the <a href="http://de.wikipedia.org/wiki/User_Agent">User Agents</a> (if you want you can only specify the main part of the string) that should be excluded from the cache.
 
 _Example: MSIE 6, Opera_
@@ -58,10 +52,9 @@ _Example: MSIE 6, Opera_
 ***
 
 ### Cache minify
-
 <a href="http://en.wikipedia.org/wiki/Minification_(programming)">Minification</a> of the browser output. Any unnecessary characters such as breaks and HTML comments are removed from the source code. If the display of the blog page is broken in some parts (eg Adsense advertising banners have disappeared), the option should be completely deactivated or only restricted to HTML.
 
-Integrated filter: _cachify_minify_ignore_tags_
+Integrated filter: _[[cachify_minify_ignore_tags|en Hooks#cachify_minify_ignore_tags]]_
 
 ***
 
