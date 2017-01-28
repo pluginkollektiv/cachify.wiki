@@ -18,6 +18,8 @@ WordPress Plugin-Repo: <a href="https://de.wordpress.org/plugins/cachify/">&rsaq
 ### Schon gewusst?
 _Cachify_ verfügt über eine eigene Produktseite: <a href="http://cachify.de/">Cachify.de</a>
 
+***
+
 # Sprungmarken
 * [[Funktionen|de Funktionen]]
 * [[Funktionsweise|de Funktionsweise]]
