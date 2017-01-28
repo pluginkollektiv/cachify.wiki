@@ -50,11 +50,12 @@ Die Dimension der Blogs mit eingesetztem Caching-Plugin ist sekundär: Das Ziel 
 ***
 
 # Sprungmarken
-* [[Funktionen|de Funktionen]]
+* [[Caching Methoden|de Caching Methoden]]
 * [[Funktionsweise|de Funktionsweise]]
 * [[Einstellungen|de Einstellungen]]
-* [[Caching Methoden|de Caching Methoden]]
-* [[Unterstützung|de Unterstützung]]
-* [[Download|de Download]]
+* [[Hooks|de Hooks]]
 * [[Häufige Fragen|de Häufige Fragen]]
+* [[Funktionen|de Funktionen]]
+* [[Download|de Download]]
+* [[Unterstützung|de Unterstützung]]
 * [[Versionsverlauf|de Versionsverlauf]]
