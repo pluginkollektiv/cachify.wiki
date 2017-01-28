@@ -2,14 +2,15 @@
 
 # [[Deutsch (German)|de Home]]
 
- * [[Funktionen|de Funktionen]]
- * [[Caching Methoden|de Caching Methoden]]
- * [[Download|de Download]]
- * [[Einstellungen|de Einstellungen]]
- * [[Funktionsweise|de Funktionsweise]]
- * [[Häufige Fragen|de Häufige Fragen]]
- * [[Unterstützung|de Unterstützung]]
- * [[Versionsverlauf|de Versionsverlauf]]
+* [[Caching Methoden|de Caching Methoden]]
+* [[Funktionsweise|de Funktionsweise]]
+* [[Einstellungen|de Einstellungen]]
+* [[Hooks|de Hooks]]
+* [[Häufige Fragen|de Häufige Fragen]]
+* [[Funktionen|de Funktionen]]
+* [[Download|de Download]]
+* [[Unterstützung|de Unterstützung]]
+* [[Versionsverlauf|de Versionsverlauf]]
 
 # [[English (Englisch)|Home]]
 
