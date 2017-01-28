@@ -50,11 +50,12 @@ The dimension of the blogs that use this caching plugin is secondary: the goal i
 ***
 
 # Jumping marks
-* [[Features|en Features]]
+* [[Cache Methods|en Cache Methods]]
 * [[Functionality|en Functionality]]
 * [[Settings|en Settings]]
-* [[Cache Methods|en Cache Methods]]
-* [[Donate|en Donate]]
-* [[Download|en Download]]
+* [[Hooks|en Hooks]]
 * [[FAQ|en FAQ]]
+* [[Features|en Features]]
+* [[Download|en Download]]
+* [[Donate|en Donate]]
 * [[Changelog|en Changelog]]
