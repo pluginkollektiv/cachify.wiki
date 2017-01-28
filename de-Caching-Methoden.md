@@ -319,11 +319,12 @@ if ( has_action('cachify_remove_post_cache') ) {
 ***
 
 # Sprungmarken
-* [[Funktionen|de Funktionen]]
+* [[Caching Methoden|de Caching Methoden]]
 * [[Funktionsweise|de Funktionsweise]]
 * [[Einstellungen|de Einstellungen]]
-* [[Caching Methoden|de Caching Methoden]]
-* [[Unterstützung|de Unterstützung]]
-* [[Download|de Download]]
+* [[Hooks|de Hooks]]
 * [[Häufige Fragen|de Häufige Fragen]]
+* [[Funktionen|de Funktionen]]
+* [[Download|de Download]]
+* [[Unterstützung|de Unterstützung]]
 * [[Versionsverlauf|de Versionsverlauf]]
