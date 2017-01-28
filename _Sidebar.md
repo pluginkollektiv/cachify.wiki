@@ -14,11 +14,12 @@
 
 # [[English (Englisch)|Home]]
 
- * [[Features|en Features]]
  * [[Cache Methods|en Cache Methods]]
- * [[Download|en Download]]
- * [[Settings|en Settings]]
  * [[Functionality|en Functionality]]
+ * [[Settings|en Settings]]
+ * [[Hooks|en Hooks]]
  * [[FAQ|en FAQ]]
+ * [[Features|en Features]]
+ * [[Download|en Download]]
  * [[Donate|en Donate]]
  * [[Changelog|en Changelog]]
