@@ -7,11 +7,12 @@ With an increasing number of dynamic widgets, templates and plugins, a WordPress
 ***
 
 # Jumping marks
-* [[Features|en Features]]
+* [[Cache Methods|en Cache Methods]]
 * [[Functionality|en Functionality]]
 * [[Settings|en Settings]]
-* [[Cache Methods|en Cache Methods]]
-* [[Donate|en Donate]]
-* [[Download|en Download]]
+* [[Hooks|en Hooks]]
 * [[FAQ|en FAQ]]
+* [[Features|en Features]]
+* [[Download|en Download]]
+* [[Donate|en Donate]]
 * [[Changelog|en Changelog]]
