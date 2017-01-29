@@ -34,7 +34,7 @@ Beispiel für _.htaccess_ (Apache):
 
 ```
 <Files index.php>
-    php_value auto_prepend_file /pfad/plugins/cachify/apc/proxy.php
+    php_value auto_prepend_file /absoluter pfad zu/plugins/cachify/apc/proxy.php
 </Files>
 ```
 
@@ -44,7 +44,7 @@ Beispiel für _nginx_-Instanzen:
 location ~ .php {
     include fastcgi_params;
     fastcgi_pass 127.0.0.1:9000;
-    fastcgi_param PHP_VALUE auto_prepend_file=/pfad/plugins/cachify/apc/proxy.php;
+    fastcgi_param PHP_VALUE auto_prepend_file=/absoluter pfad zu/plugins/cachify/apc/proxy.php;
 
     location ~ /wp-admin/ {
         include fastcgi_params;
@@ -148,8 +148,8 @@ Erweiterung der _.htaccess_ (Apache), wenn die Website **nur über http** erreic
         RewriteCond %{QUERY_STRING} =""
         RewriteCond %{HTTP_COOKIE} !(wp-postpass|wordpress_logged_in|comment_author)_
         RewriteCond %{HTTP:Accept-Encoding} gzip
-        RewriteCond %{DOCUMENT_ROOT}/wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html.gz -f
-        RewriteRule ^(.*) /wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html.gz [L]
+        RewriteCond %{DOCUMENT_ROOT}/pfad/wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html.gz -f
+        RewriteRule ^(.*) /pfad/wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html.gz [L]
 
         AddType text/html .gz
         AddEncoding gzip .gz
@@ -161,8 +161,8 @@ Erweiterung der _.htaccess_ (Apache), wenn die Website **nur über http** erreic
     RewriteCond %{REQUEST_METHOD} !=POST
     RewriteCond %{QUERY_STRING} =""
     RewriteCond %{HTTP_COOKIE} !(wp-postpass|wordpress_logged_in|comment_author)_
-    RewriteCond %{DOCUMENT_ROOT}/wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html -f
-    RewriteRule ^(.*) /wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html [L]
+    RewriteCond %{DOCUMENT_ROOT}/pfad/wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html -f
+    RewriteRule ^(.*) /pfad/wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html [L]
 </IfModule>
 # END CACHIFY
 ```
