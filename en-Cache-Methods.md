@@ -149,8 +149,8 @@ Extension of the _.htaccess_ (Apache), if the website is **only accessible via h
         RewriteCond %{QUERY_STRING} =""
         RewriteCond %{HTTP_COOKIE} !(wp-postpass|wordpress_logged_in|comment_author)_
         RewriteCond %{HTTP:Accept-Encoding} gzip
-        RewriteCond %{DOCUMENT_ROOT}/path/wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html.gz -f
-        RewriteRule ^(.*) /path/wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html.gz [L]
+        RewriteCond %{DOCUMENT_ROOT}/path to/wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html.gz -f
+        RewriteRule ^(.*) /path to/wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html.gz [L]
 
         AddType text/html .gz
         AddEncoding gzip .gz
@@ -162,8 +162,8 @@ Extension of the _.htaccess_ (Apache), if the website is **only accessible via h
     RewriteCond %{REQUEST_METHOD} !=POST
     RewriteCond %{QUERY_STRING} =""
     RewriteCond %{HTTP_COOKIE} !(wp-postpass|wordpress_logged_in|comment_author)_
-    RewriteCond %{DOCUMENT_ROOT}/path/wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html -f
-    RewriteRule ^(.*) /path/wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html [L]
+    RewriteCond %{DOCUMENT_ROOT}/path to/wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html -f
+    RewriteRule ^(.*) /path to/wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html [L]
 </IfModule>
 # END CACHIFY
 ```
