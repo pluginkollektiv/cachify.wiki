@@ -4,7 +4,7 @@ The fact that professional and passionate (further) development of a plugin is a
 
 Would you like to promote the development of _Cachify_?
 
-* [PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LG5VC9KXMAYXJ)
+* [PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=8CH5FPR88QYML)
 
 Thanks!
 
