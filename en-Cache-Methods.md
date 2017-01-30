@@ -173,7 +173,7 @@ _.htaccess_ extension for websites that can be reached under both **http and htt
 _Notes about .htaccess customizations_
 
 * Within the _.htaccess_, the above extension has a higher priority and must be placed above the WordPress Rewrite rules (marked mostly by _# BEGIN WordPress … # END WordPress_).
-* If the website is **only accessible via SSL/TLS**, you must edit `/wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html` to /wp-content/cache/cachify/**https-**%{HTTP_HOST}%{REQUEST_URI}index.html
+* If the website is **only accessible via SSL/TLS**, you have to edit `/wp-content/cache/cachify/%{HTTP_HOST}%{REQUEST_URI}index.html` to /wp-content/cache/cachify/**https-**%{HTTP_HOST}%{REQUEST_URI}index.html
 * Some (few) hosters (like domainFACTORY and 1und1) do not provide the Apache variable _%{DOCUMENT_ROOT}_. This results in an incomplete file path. In such cases, please manually prepend the document path (instead of a variable), see instructions [DOCUMENT_ROOT in .htaccess with server path replace](http://domainhostinfo.de/so-funktioniert-cachify-auch-bei-domainfactory/).
 * Changes to the _.htaccess_ file can not be made if PHP is run as _fcgi_.
 * If there are partial errors in the redirects within the blog, the [shutdown](https://gist.github.com/sergejmueller/5398965) of the _Apache Content Cache_ can help.
