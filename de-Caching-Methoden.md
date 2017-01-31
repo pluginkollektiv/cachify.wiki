@@ -105,6 +105,7 @@ location @nocache {
 _Hinweise zu Nginx-Anpassungen_
 
 * Bei Domains mit [FQDN](http://en.wikipedia.org/wiki/Fully_qualified_domain_name) muss die Nginx-Variable $host gegen $http_host getauscht werden.
+* If you have errors please try to change memcached_pass localhost:11211; to memcached_pass 127.0.0.1:11211; This forces IPv4 because some memcached servers are configured to allow only ipv4.
 
 #### Warum nur für Nginx?
 
