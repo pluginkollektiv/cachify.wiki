@@ -105,7 +105,7 @@ location @nocache {
 _Notes about Nginx customizations_
 
 * For domains with [FQDN](http://en.wikipedia.org/wiki/Fully_qualified_domain_name), the variable ${http_host} must be used instead of ${host}.
-* If you have errors please try to change memcached_pass localhost:11211; to memcached_pass 127.0.0.1:11211; This forces IPv4 because some servers that allow ipv4 and ipv6 are configured to bind memcached to ipv4 only.
+* If you have errors please try to change `memcached_pass localhost:11211;` to `memcached_pass 127.0.0.1:11211;`. This forces IPv4 because some servers that allow ipv4 and ipv6 are configured to bind memcached to ipv4 only.
 
 #### Why only for Nginx?
 
