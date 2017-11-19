@@ -45,7 +45,7 @@ Erweiterung der Ausnahmeliste für einzelne Blogseiten. Eine Komma-separierte Li
 
 _Beispiel: 1, 2, 3_
 
-Integrierter Filter: <a href="https://gist.github.com/sergejmueller/6990637" target="_blank">cachify_skip_cache</a>
+Integrierter Filter: <a href="https://github.com/pluginkollektiv/cachify/wiki/de-Hooks#cachify_skip_cache" target="_blank">cachify_skip_cache</a>
 
 ***
 
